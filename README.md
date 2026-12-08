@@ -4,6 +4,8 @@
 
 [完整中文发布报告](01_产出/发布报告.md) · [原始测速和复现脚本](03_验证/) · [三款 Agent 对照](03_验证/版本验证/pelican/agent-comparison/)
 
+[在线看三份动画](https://hlonglin.github.io/local-llm-256k-benchmarks/) · [本地演示首页](index.html)（下载或克隆仓库后双击打开）
+
 ## 复现环境
 
 - 把 RustingStrata v1.7.0 的 Windows x86_64 程序放到 `02_部署/RustingStrata-v1.7.0/rustingstrata.exe`。同目录放 CUDA 13 NVRTC 运行库 `nvrtc64_130_0.dll` 和配套的 NVRTC builtins DLL。本机使用支持该运行库的 NVIDIA 596.49 驱动。 [引擎发布页](https://github.com/RustingStudio/RustingStrata/releases/tag/v1.7.0) · [NVIDIA CUDA 下载](https://developer.nvidia.com/cuda-downloads)

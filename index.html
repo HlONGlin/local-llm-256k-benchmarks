@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="观看 Pi、OpenCode 和 Claude Code 使用本地 Qwen4-35B-A3B 生成的鹈鹕骑自行车动画。">
+  <title>鹈鹕骑自行车 · 三款 Agent 动画</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      line-height: 1.55;
+      color: #18263a;
+      background: #f5f7fa;
+    }
+    body { margin: 0; }
+    main { max-width: 1120px; margin-inline: auto; padding: clamp(20px, 5vw, 64px); }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.2; }
+    header p { margin: 14px 0 28px; color: #42546a; }
+    .animations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+      gap: 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .animation {
+      display: block;
+      height: 100%;
+      overflow: hidden;
+      border: 1px solid #cdd7e4;
+      border-radius: 14px;
+      background: #fff;
+      color: inherit;
+      text-decoration: none;
+    }
+    .animation:hover { border-color: #1c57a6; }
+    .animation:focus-visible { outline: 3px solid #1c57a6; outline-offset: 4px; }
+    .animation img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: contain;
+      background: #edf1f7;
+    }
+    .label {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 4px 12px;
+      padding: 14px 16px;
+    }
+    .label strong { font-size: 1.15rem; }
+    .action { color: #1c57a6; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>鹈鹕骑自行车</h1>
+      <p>三款 Agent 使用本地 Qwen4-35B-A3B 生成的动画。打开后自动播放，可暂停或切换骑行方向。</p>
+    </header>
+    <ul class="animations" aria-label="三款 Agent 的动画">
+      <li>
+        <a class="animation" href="03_验证/版本验证/pelican/agent-comparison/direction-variant/pi/pelican.html">
+          <img src="03_验证/版本验证/pelican/agent-comparison/direction-variant/pi/initial.png" alt="">
+          <span class="label"><strong>Pi</strong><span class="action">观看动画</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="animation" href="03_验证/版本验证/pelican/agent-comparison/direction-variant/opencode/pelican.html">
+          <img src="03_验证/版本验证/pelican/agent-comparison/direction-variant/opencode/initial.png" alt="">
+          <span class="label"><strong>OpenCode</strong><span class="action">观看动画</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="animation" href="03_验证/版本验证/pelican/agent-comparison/direction-variant/claude-code/pelican.html">
+          <img src="03_验证/版本验证/pelican/agent-comparison/direction-variant/claude-code/initial.png" alt="">
+          <span class="label"><strong>Claude Code</strong><span class="action">观看动画</span></span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
