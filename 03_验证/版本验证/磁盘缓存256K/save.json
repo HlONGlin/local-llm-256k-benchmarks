@@ -1,0 +1,14 @@
+{
+    "pid":  396,
+    "process_started_at":  "2026-12-08T20:31:47.6705205+08:00",
+    "save_elapsed_s":  6.4258865,
+    "snapshot":  {
+                     "filename":  "bench-near-full-20261208.bin",
+                     "id_slot":  0,
+                     "n_saved":  261668,
+                     "n_written":  7068792896,
+                     "timings":  {
+                                     "save_ms":  6419.3781
+                                 }
+                 }
+}

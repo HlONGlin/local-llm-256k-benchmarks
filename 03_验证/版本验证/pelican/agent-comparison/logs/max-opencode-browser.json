@@ -1,0 +1,24 @@
+{
+  "agent": "opencode",
+  "file": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\max-effort\\opencode\\pelican.html",
+  "sha256": "DBC7C572747D1306CFA8A8E41DA1380146525F94498255E8C38AD9CE69C46338",
+  "url": "<local-file-url>",
+  "title": "Pelican Riding a Bicycle",
+  "width": 390,
+  "scroll_width": 390,
+  "graphics": 1,
+  "moves": false,
+  "changed": [],
+  "paused": true,
+  "resumes": false,
+  "controls": [
+    "Pause",
+    "Pause",
+    "Pause"
+  ],
+  "external": [],
+  "console": {
+    "entries": [],
+    "truncated": false
+  }
+}

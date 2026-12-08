@@ -1,0 +1,9 @@
+{"type": "session", "timestamp": "2026-12-08T13:15:10.117Z"}
+{"type": "agent_start"}
+{"type": "turn_start"}
+{"type": "tool_execution_start", "tool": "write", "argument_names": ["content", "path"], "file": "pelican.html", "content_sha256": "30a42879193ca675e0b1802018ec7a33f0a86649985f1710030a006a891c8804", "content_characters": 5619}
+{"type": "tool_execution_end", "toolName": "write", "isError": false, "durationMs": 2}
+{"type": "turn_end", "usage": {"input": 1491, "output": 17926, "cacheRead": 0, "cacheWrite": 0, "reasoning": 0, "totalTokens": 19417, "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0, "total": 0, "totalFromProvider": false}}, "stopReason": "toolUse", "rawStopReason": "tool_calls", "durationMs": 288639, "thinkingLevel": "max"}
+{"type": "turn_start"}
+{"type": "turn_end", "usage": {"input": 17, "output": 107, "cacheRead": 19418, "cacheWrite": 0, "reasoning": 0, "totalTokens": 19542, "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0, "total": 0, "totalFromProvider": false}}, "stopReason": "stop", "rawStopReason": "stop", "durationMs": 2014, "thinkingLevel": "max"}
+{"type": "agent_settled", "aborted": false}

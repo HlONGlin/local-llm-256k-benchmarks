@@ -1,0 +1,8 @@
+draw();
+  requestAnimationFrame(loop);
+}
+lastTime = performance.now();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

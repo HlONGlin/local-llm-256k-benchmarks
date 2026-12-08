@@ -1,0 +1,4 @@
+[slot-cache] {"pid":27988,"details":{"snapshot":"auto-slot0-8080.bin","port":8080},"action":"started","at":"2026-12-08T20:45:18.2749731+08:00"}
+[slot-cache] {"pid":27988,"details":"auto-slot0-8080.bin","action":"no-snapshot","at":"2026-12-08T20:45:26.8477547+08:00"}
+[slot-cache] {"pid":27988,"details":{"startup_ms":8598,"model_ready_ms":8298},"action":"ready","at":"2026-12-08T20:45:26.8506832+08:00"}
+[slot-cache] {"pid":27988,"details":{"snapshot":{"filename":"auto-slot0-8080.bin","id_slot":0,"n_saved":261668,"n_written":7068792896,"timings":{"save_ms":5807.0851999999995}},"requests":1},"action":"saved","at":"2026-12-08T20:45:55.1234985+08:00"}

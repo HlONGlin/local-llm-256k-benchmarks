@@ -1,0 +1,10 @@
+{
+    "pid":  29556,
+    "process_started_at":  "2026-12-08T20:38:17.8072944+08:00",
+    "previous_pid":  396,
+    "health":  {
+                   "slots":  1,
+                   "status":  "ok",
+                   "waiting":  0
+               }
+}

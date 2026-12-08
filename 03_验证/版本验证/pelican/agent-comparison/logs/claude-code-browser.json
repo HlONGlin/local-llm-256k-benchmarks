@@ -1,0 +1,30 @@
+{
+  "agent": "claude-code",
+  "title": "Pelican Cyclist",
+  "width": 390,
+  "scroll_width": 390,
+  "graphics": 1,
+  "moves": true,
+  "changed": [
+    "cl",
+    "tr",
+    "lf",
+    "wr",
+    "wf",
+    "p1",
+    "p2",
+    "ln"
+  ],
+  "paused": true,
+  "resumes": true,
+  "controls": [
+    "Pause",
+    "Resume",
+    "Pause"
+  ],
+  "external": [],
+  "console": {
+    "entries": [],
+    "truncated": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-08T20:45:40.140541+08:00",
+  "model": {
+    "created": 1796733935,
+    "id": "qwen4-local",
+    "meta": {
+      "n_ctx": 262144,
+      "n_ctx_train": 1048576,
+      "reasoning_effort": [
+        "off",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    "object": "model",
+    "owned_by": "strata"
+  },
+  "target_content_tokens": 261632,
+  "content_tokens": 261604,
+  "ledger_rows": 5695,
+  "reply_limit": 128,
+  "record_depth_percent": {
+    "ORCHID": 1,
+    "LANTERN": 50,
+    "GLACIER": 99
+  },
+  "expected": {
+    "ORCHID": "KM7Q-2849",
+    "LANTERN": "TF3V-6915",
+    "GLACIER": "BX8N-4372"
+  },
+  "resources": [
+    {
+      "time": "2026-12-08T20:45:45.994676+08:00",
+      "gpu_used_MiB": 8555,
+      "gpu_free_MiB": 3456,
+      "ram_available_bytes": 13384929280
+    },
+    {
+      "time": "2026-12-08T20:45:48.034848+08:00",
+      "gpu_used_MiB": 8563,
+      "gpu_free_MiB": 3448,
+      "ram_available_bytes": 12064165888
+    }
+  ],
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 261627,
+    "prompt_tokens_details": {
+      "cached_tokens": 261622
+    },
+    "total_tokens": 261665
+  },
+  "timings": {
+    "cache_n": 261622,
+    "predicted_ms": 2150.2945000000004,
+    "predicted_n": 38,
+    "predicted_per_second": 17.671997951908445,
+    "predicted_per_token_ms": 56.58669736842106,
+    "prompt_ms": 803.7664,
+    "prompt_n": 5,
+    "prompt_per_second": 6.220712883743337,
+    "prompt_per_token_ms": 160.75328
+  },
+  "first_output_s": 1.1380052999993495,
+  "finish_reason": "stop",
+  "snapshot_restore": {
+    "filename": "bench-near-full-20261208.bin",
+    "id_slot": 0,
+    "n_read": 7068792896,
+    "n_restored": 261668,
+    "timings": {
+      "restore_ms": 5780.376
+    }
+  },
+  "snapshot_restore_s": 5.791988799999672,
+  "request_started_monotonic_ns": 27167601534800,
+  "first_output_monotonic_ns": 27168739540800,
+  "request_ended_monotonic_ns": 27170891379400,
+  "wall_s": 3.2898440999997547,
+  "response": "ORCHID: KM7Q-2849\nLANTERN: TF3V-6915\nGLACIER: BX8N-4372",
+  "recall": {
+    "ORCHID": true,
+    "LANTERN": true,
+    "GLACIER": true
+  },
+  "window_fraction": 0.9980278015136719,
+  "cached_prompt_tokens": 261622
+}

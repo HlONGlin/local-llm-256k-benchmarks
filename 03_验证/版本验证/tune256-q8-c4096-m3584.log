@@ -1,0 +1,21 @@
+[19:34:42] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[19:34:42] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[19:34:43] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[19:34:43] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[19:34:44] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[19:34:44] GPU memory: 6908 MB for weights and state (KV 2720 MB for 262144 tokens, prefill 1160 MB), 358 of 10496 experts on the GPU in 585 MB
+[19:34:45] settings: ctx 262144, kv q8, chunk 4096 (flag), mtp 3 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+[19:34:49] warm-up: 512 tokens in 4.2 s
+[19:34:49] loaded qwen4-local
+[19:34:51] request: POST /v1/chat/completions key=open model=qwen4-local prompt=32762 tok stream=true tools=0
+[19:34:51] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:34:53] prefill: 6.2 tok/s, 13 tok
+[19:34:57] prefill: 670.5 tok/s, 4109 tok
+[19:34:59] prefill: 1008.2 tok/s, 8205 tok
+[19:35:01] prefill: 1212.4 tok/s, 12301 tok
+[19:35:03] prefill: 1348.8 tok/s, 16397 tok
+[19:35:07] prefill: 1267.1 tok/s, 20493 tok
+[19:35:09] prefill: 1352.4 tok/s, 24589 tok
+[19:35:13] prefill: 1292.4 tok/s, 28685 tok
+[19:35:15] decode: 0.5 tok/s, 1 tok
+[19:35:16] done: key=open model=qwen4-local prompt=32762 tok (0 cached) -> 38 tok in 0.73 s, decode 52.4 tok/s, prefill 1359.0 tok/s, expert hit rate 2.4%, MTP drafts accepted 30/33 (90.9%), finish=stop

@@ -1,0 +1,53 @@
+{
+  "backend": "cuda",
+  "backend_arg": "cuda",
+  "chunk": 2048,
+  "ctx": 8192,
+  "device": [
+    0
+  ],
+  "drafts": {
+    "accepted": 927,
+    "made": 1053
+  },
+  "expert": {
+    "bytes_per_token": 562561024,
+    "hit_rate_pct": 87.9,
+    "mb_per_token": 536.5,
+    "misses": 66289,
+    "resident": 4233,
+    "swaps": 9022,
+    "total": 10496
+  },
+  "kv": "f16",
+  "model": {
+    "name": "Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+    "path": "<project>\\02_部署\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf"
+  },
+  "mtp": 2,
+  "reps": 3,
+  "results": [
+    {
+      "decode_tok_s": {
+        "max": 108.0,
+        "mean": 91.3,
+        "min": 80.4
+      },
+      "expert": {
+        "at_decode_tok_s": 85.3,
+        "bytes_per_token": 562561024,
+        "gb_per_s": 48.0,
+        "mb_per_token": 536.5
+      },
+      "pp": 4086,
+      "prefill_tok_s": {
+        "max": 1468.5,
+        "mean": 1155.0,
+        "min": 581.5
+      }
+    }
+  ],
+  "schema": "strata.bench.v1",
+  "tg": 512,
+  "unix_time": 1796727506
+}

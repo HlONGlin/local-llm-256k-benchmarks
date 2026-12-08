@@ -1,0 +1,16 @@
+[19:16:39] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[19:16:39] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[19:16:39] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[19:16:39] compiling CUDA kernels for sm_89 with NVRTC 13.2 (first run only, ~15 s)
+[19:18:15] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[19:18:16] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[19:18:24] GPU memory: 4938 MB for weights and state (KV 1440 MB for 262144 tokens, prefill 629 MB), 3126 of 10496 experts on the GPU in 5113 MB
+[19:18:24] settings: ctx 262144, kv q4, chunk 2048 (flag), mtp 3 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+[19:18:30] warm-up: 512 tokens in 6.1 s
+[19:18:30] loaded qwen4-local
+[19:18:30] request 0: 你的主机中的软件中止了一个已建立的连接。 (os error 10053)
+[19:18:36] request: POST /v1/chat/completions key=open model=qwen4-local prompt=261627 tok stream=true tools=0
+[19:18:36] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:18:39] prefill: 3.2 tok/s, 13 tok
+[19:19:24] prefill: 42.7 tok/s, 2061 tok
+[19:20:34] prefill: 34.7 tok/s, 4109 tok

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican Rider</title>
+<style>
+html,body{margin:0;background:#cdeafd;font-family:system-ui,sans-serif}
+.w{max-width:390px;margin:0 auto}
+svg{display:block;width:100%;height:auto}
+.u{display:flex;gap:8px;padding:8px}
+button{flex:1;padding:10px 0;font:600 15px system-ui,sans-serif;border:0;border-radius:8px;background:#0277bd;color:#fff;cursor:pointer}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:3px solid #ff9800}
+</style>
+</head>
+<body>
+<div class="w">
+<svg viewBox="0 0 390 240" role="img" aria-label="A pelican riding a bicycle through moving scenery">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc3f7"/><stop offset="1" stop-color="#e1f5fe"/></linearGradient>
+<g id="wheel"><circle r="25" fill="none" stroke="#263238" stroke-width="4"/><path d="M-25 0H25M-21.7-12.5L21.7 12.5M-12.5-21.7L12.5 21.7M0-25V25M12.5-21.7L-12.5 21.7M21.7-12.5L-21.7 12.5" stroke="#b0bec5" stroke-width="1.5"/><circle r="3.5" fill="#455a64"/></g>
+<g id="tree"><rect x="-2.5" y="-16" width="5" height="16" fill="#795548"/><circle cy="-24" r="11" fill="#66bb6a"/><circle cx="-8" cy="-18" r="7" fill="#81c784"/><circle cx="8" cy="-18" r="7" fill="#4caf50"/></g>
+<g id="cloud" fill="#fff" opacity=".9"><ellipse rx="20" ry="8"/><ellipse cx="-13" cy="3" rx="12" ry="6"/><ellipse cx="13" cy="3" rx="12" ry="6"/></g>
+</defs>
+<rect width="390" height="190" fill="url(#sky)"/>
+<circle cx="330" cy="42" r="17" fill="#ffd54f"/>
+<g id="clouds"><use href="#cloud" x="60" y="42"/><use href="#cloud" x="190" y="64"/><use href="#cloud" x="310" y="36"/><use href="#cloud" x="450" y="42"/><use href="#cloud" x="580" y="64"/><use href="#cloud" x="700" y="36"/></g>
+<path d="M0 190Q75 138 160 190Z" fill="#a5d6a7"/><path d="M150 190Q255 128 390 190Z" fill="#81c784"/>
+<rect y="190" width="390" height="50" fill="#8bc34a"/>
+<g id="scenery"><use href="#tree" x="35" y="204"/><use href="#tree" x="125" y="204"/><use href="#tree" x="225" y="204"/><use href="#tree" x="320" y="204"/><use href="#tree" x="425" y="204"/><use href="#tree" x="515" y="204"/><use href="#tree" x="615" y="204"/><use href="#tree" x="710" y="204"/><circle cx="80" cy="202" r="5" fill="#7cb342"/><circle cx="180" cy="202" r="4" fill="#689f38"/><circle cx="280" cy="202" r="5" fill="#7cb342"/><circle cx="470" cy="202" r="5" fill="#7cb342"/><circle cx="570" cy="202" r="4" fill="#689f38"/><circle cx="670" cy="202" r="5" fill="#7cb342"/></g>
+<rect y="205" width="390" height="35" fill="#607d8b"/>
+<line id="dash" x1="0" y1="222" x2="390" y2="222" stroke="#eceff1" stroke-width="3" stroke-dasharray="18 22"/>
+<g id="rider">
+<use id="wR" href="#wheel" transform="translate(150 180)"/>
+<use id="wF" href="#wheel" transform="translate(250 180)"/>
+<path d="M150 180L183 136M200 180L183 136M200 180L237 136M183 136L237 136M150 180L200 180M237 136L250 180" stroke="#e53935" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M150 175L200 174M150 185L200 186" stroke="#78909c" stroke-width="1.5"/>
+<circle cx="200" cy="180" r="6" fill="none" stroke="#546e7a" stroke-width="2"/>
+<path id="crank" d="" stroke="#37474f" stroke-width="3.5" stroke-linecap="round"/>
+<rect id="pedF" x="-6" y="-1.5" width="12" height="3" rx="1.5" fill="#4e342e"/>
+<path id="legF" d="" stroke="#f57c00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="183" cy="132" rx="9" ry="3.5" fill="#37474f"/>
+<path d="M237 136L234 127M228 128L241 125" stroke="#37474f" stroke-width="3" stroke-linecap="round"/>
+<path d="M154 106L134 97L150 115Z" fill="#cfd8dc"/>
+<ellipse cx="178" cy="112" rx="27" ry="19" fill="#fafafa" stroke="#cfd8dc" transform="rotate(-8 178 112)"/>
+<path d="M194 102L212 85" stroke="#fafafa" stroke-width="9" stroke-linecap="round"/>
+<circle cx="214" cy="82" r="10.5" fill="#fafafa"/>
+<path d="M222 79L279 89L222 87Z" fill="#ffa726"/>
+<path d="M222 87Q247 106 277 90Z" fill="#ffcc80" stroke="#fb8c00"/>
+<circle cx="217" cy="80" r="1.8" fill="#263238"/>
+<ellipse cx="172" cy="110" rx="16" ry="9" fill="#eceff1" stroke="#b0bec5" transform="rotate(-15 172 110)"/>
+<path id="legN" d="" stroke="#fb8c00" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect id="pedN" x="-6" y="-1.5" width="12" height="3" rx="1.5" fill="#3e2723"/>
+</g>
+</svg>
+<div class="u"><button id="pause" type="button">Pause</button><button id="reverse" type="button" aria-pressed="false">Reverse</button></div>
+</div>
+<script>
+const $=i=>document.getElementById(i);
+const rider=$('rider'),sc=$('scenery'),cl=$('clouds'),dash=$('dash'),wR=$('wR'),wF=$('wF'),crank=$('crank'),legN=$('legN'),legF=$('legF'),pedN=$('pedN'),pedF=$('pedF'),pb=$('pause'),rb=$('reverse');
+let dir=1,run=true,off=0,ang=0,ca=0,last=0;
+const m=v=>-(((v%390)+390)%390);
+function ik(hx,hy,fx,fy,a,b){let dx=fx-hx,dy=fy-hy,d=Math.hypot(dx,dy);d=Math.max(Math.abs(a-b)+.01,Math.min(a+b-.01,d));const ux=dx/d,uy=dy/d,c=(d*d+a*a-b*b)/(2*d*a),s=Math.sqrt(Math.max(0,1-c*c)),x1=hx+a*(c*ux-s*uy),y1=hy+a*(c*uy+s*ux),x2=hx+a*(c*ux+s*uy),y2=hy+a*(c*uy-s*ux);return x1>x2?[x1,y1]:[x2,y2];}
+function leg(hx,hy,px,py){const k=ik(hx,hy,px,py,34,36);return'M'+hx+' '+hy+'L'+k[0].toFixed(1)+' '+k[1].toFixed(1)+'L'+px.toFixed(1)+' '+py.toFixed(1)+'l8 2';}
+function render(){rider.setAttribute('transform',dir<0?'translate(400 0) scale(-1 1)':'');sc.setAttribute('transform','translate('+m(off).toFixed(1)+' 0)');cl.setAttribute('transform','translate('+m(off*.4).toFixed(1)+' 0)');dash.setAttribute('stroke-dashoffset',(((off%40)+40)%40).toFixed(1));wR.setAttribute('transform','translate(150 180) rotate('+ang.toFixed(1)+')');wF.setAttribute('transform','translate(250 180) rotate('+ang.toFixed(1)+')');const a=ca*Math.PI/180,r=11,bx=200,by=180,p1x=bx+r*Math.cos(a),p1y=by+r*Math.sin(a),p2x=bx-r*Math.cos(a),p2y=by-r*Math.sin(a);crank.setAttribute('d','M'+bx+' '+by+'L'+p1x.toFixed(1)+' '+p1y.toFixed(1)+'M'+bx+' '+by+'L'+p2x.toFixed(1)+' '+p2y.toFixed(1));pedN.setAttribute('transform','translate('+p1x.toFixed(1)+' '+p1y.toFixed(1)+')');pedF.setAttribute('transform','translate('+p2x.toFixed(1)+' '+p2y.toFixed(1)+')');legN.setAttribute('d',leg(180,126,p1x,p1y));legF.setAttribute('d',leg(180,126,p2x,p2y));}
+function tick(ts){if(!last)last=ts;const dt=Math.min((ts-last)/1000,.05);last=ts;if(run){off+=130*dir*dt;ang+=298*dir*dt;ca+=340*dir*dt;render();}requestAnimationFrame(tick);}
+pb.onclick=()=>{run=!run;pb.textContent=run?'Pause':'Resume';};
+rb.onclick=()=>{dir=-dir;rb.setAttribute('aria-pressed',dir<0);render();};
+render();requestAnimationFrame(tick);
+</script>
+</body>
+</html>

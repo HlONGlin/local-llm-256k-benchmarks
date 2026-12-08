@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican Commute</title>
+<style>
+body{margin:0;background:#263238;display:flex;flex-direction:column;align-items:center;font-family:system-ui,sans-serif}
+main{width:100%;max-width:390px}
+svg{width:100%;height:auto;display:block;border-radius:0 0 10px 10px}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+button{display:block;margin:10px auto;padding:8px 22px;font-size:16px;border:0;border-radius:20px;background:#ffb300;color:#263238;cursor:pointer}
+button:focus-visible{outline:3px solid #fff}
+</style>
+</head>
+<body>
+<main>
+<h1>A long-billed pelican riding a bicycle</h1>
+<svg viewBox="0 0 390 260" role="img" aria-label="Animated scene: a white pelican with a long orange bill pedals a red bicycle along a road while trees and clouds drift by.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7ec8f0"/><stop offset="1" stop-color="#eaf7ff"/>
+</linearGradient>
+<g id="wheel" fill="none" stroke="#37474f">
+<circle r="34" stroke-width="5"/><circle r="4" fill="#37474f" stroke="none"/>
+<path stroke-width="2" d="M0-31V31M-26.8-15.5L26.8 15.5M-26.8 15.5L26.8-15.5"/>
+</g>
+<g id="tree"><rect x="-3" y="-16" width="6" height="18" fill="#8d6e63"/><circle cy="-24" r="15" fill="#66bb6a"/></g>
+<g id="cl" fill="#fff" opacity=".9"><ellipse rx="26" ry="10"/><ellipse cx="18" cy="-7" rx="16" ry="8"/></g>
+</defs>
+<rect width="390" height="260" fill="url(#sky)"/>
+<circle cx="330" cy="42" r="20" fill="#ffd75e"/>
+<g id="cl"><use href="#cl" x="60" y="52"/><use href="#cl" x="230" y="36"/><use href="#cl" x="330" y="78"/><use href="#cl" x="450" y="52"/><use href="#cl" x="620" y="36"/><use href="#cl" x="720" y="78"/></g>
+<path d="M0 224Q70 168 140 224Q210 172 280 224Q340 178 390 224Z" fill="#aed581"/>
+<rect y="222" width="390" height="10" fill="#7cb342"/>
+<g id="bg"><use href="#tree" x="40" y="224"/><use href="#tree" x="150" y="224"/><use href="#tree" x="262" y="224"/><use href="#tree" x="352" y="224"/><use href="#tree" x="430" y="224"/><use href="#tree" x="540" y="224"/><use href="#tree" x="652" y="224"/><use href="#tree" x="742" y="224"/></g>
+<rect y="230" width="390" height="30" fill="#616161"/>
+<line id="rd" x1="0" y1="245" x2="390" y2="245" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/>
+<g id="wr" transform="translate(110 196)"><use href="#wheel"/></g>
+<g id="wf" transform="translate(280 196)"><use href="#wheel"/></g>
+<path d="M110 196L160 132L195 196ZM195 196L255 140L160 132M255 140L280 196M255 140L249 127L263 123M148 130H172" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="cr" transform="translate(195 196)"><line x1="-16" y1="0" x2="16" y2="0" stroke="#37474f" stroke-width="4"/><circle cx="16" r="3.5" fill="#212121"/><circle cx="-16" r="3.5" fill="#212121"/></g>
+<path id="l1" d="" fill="none" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<path d="M116 96L90 82L112 110Z" fill="#eceff1"/>
+<ellipse cx="150" cy="102" rx="36" ry="24" fill="#fff" stroke="#cfd8dc" stroke-width="2"/>
+<path d="M165 95Q185 62 205 58" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+<circle cx="207" cy="58" r="11" fill="#fff"/>
+<path d="M214 53Q272 57 276 66Q240 80 213 65Z" fill="#ff9800"/>
+<circle cx="209" cy="55" r="2.2" fill="#263238"/>
+<path d="M132 96Q150 82 172 96Q152 112 132 96Z" fill="#eceff1" stroke="#cfd8dc"/>
+<path d="M158 98Q205 108 250 134" fill="none" stroke="#eceff1" stroke-width="9" stroke-linecap="round"/>
+<path id="l2" d="" fill="none" stroke="#fb8c00" stroke-width="5" stroke-linecap="round"/>
+</svg>
+<button id="p" type="button" aria-pressed="false">Pause</button>
+</main>
+<script>
+var S=function(id){return document.getElementById(id)};
+var wr=S('wr'),wf=S('wf'),cr=S('cr'),bg=S('bg'),cl=S('cl'),rd=S('rd'),l1=S('l1'),l2=S('l2'),btn=S('p');
+var t=0,ps=0,paused=false;
+btn.onclick=function(){paused=!paused;btn.textContent=paused?'Resume':'Pause';btn.setAttribute('aria-pressed',String(paused))};
+function leg(hx,hy,px,py){var mx=(hx+px)/2,my=(hy+py)/2,dx=px-hx,dy=py-hy,L=Math.hypot(dx,dy)||1,k=13;return'M'+hx+' '+hy+'Q'+(mx+dy/L*k)+' '+(my-dx/L*k)+' '+px+' '+py}
+function draw(){
+var wa=t*300;
+wr.setAttribute('transform','translate(110 196) rotate('+wa+')');
+wf.setAttribute('transform','translate(280 196) rotate('+wa+')');
+var a=t*2.6;
+cr.setAttribute('transform','translate(195 196) rotate('+(a*57.2958)+')');
+var px=195+16*Math.cos(a),py=196+16*Math.sin(a);
+var qx=195-16*Math.cos(a),qy=196-16*Math.sin(a);
+l1.setAttribute('d',leg(158,122,qx,qy));
+l2.setAttribute('d',leg(158,122,px,py));
+var off=(t*140)%390;
+bg.setAttribute('transform','translate('+(-off)+' 0)');
+cl.setAttribute('transform','translate('+(-(t*25)%390)+' 0)');
+rd.setAttribute('stroke-dashoffset',off);
+}
+function loop(ts){if(!paused&&ps)t+=(ts-ps)/1000;ps=ts;draw();requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

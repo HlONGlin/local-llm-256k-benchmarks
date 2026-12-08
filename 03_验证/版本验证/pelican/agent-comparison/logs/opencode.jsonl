@@ -1,0 +1,7 @@
+{"type": "step_start", "timestamp": 1796734704667}
+{"type": "tool_use", "timestamp": 1796734871476, "tool": "write", "argument_names": ["value"], "status": "error"}
+{"type": "step_finish", "timestamp": 1796734871476, "reason": "length", "tokens": {"total": 16266, "input": 3978, "output": 12288, "reasoning": 0, "cache": {"write": 0, "read": 0}}}
+{"type": "step_start", "timestamp": 1796734874799}
+{"type": "tool_use", "timestamp": 1796735082080, "tool": "write", "argument_names": ["value"], "status": "error"}
+{"type": "step_finish", "timestamp": 1796735082080, "reason": "length", "tokens": {"total": 31560, "input": 3006, "output": 12288, "reasoning": 0, "cache": {"write": 0, "read": 16266}}}
+{"type": "step_start", "timestamp": 1796735083716}

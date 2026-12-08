@@ -1,0 +1,215 @@
+{
+  "model": "qwen4-local",
+  "rounds": [
+    {
+      "label": "Harbor",
+      "first_output_s": 2.9033983999979682,
+      "wall_s": 7.21682839999994,
+      "output_tokens": 512,
+      "output_tokens_per_wall_s": 70.9452922560836,
+      "cached_prompt_tokens": 0,
+      "finish_reason": "length",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 4311.7434,
+        "predicted_n": 512,
+        "predicted_per_second": 118.74547079958421,
+        "predicted_per_token_ms": 8.421373828125,
+        "prompt_ms": 2887.6473,
+        "prompt_n": 4104,
+        "prompt_per_second": 1421.2262003050025,
+        "prompt_per_token_ms": 0.7036177631578947
+      },
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 4104,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 4616
+      }
+    },
+    {
+      "label": "Cedar",
+      "first_output_s": 2.756613899997319,
+      "wall_s": 7.19863229999828,
+      "output_tokens": 512,
+      "output_tokens_per_wall_s": 71.12462182574909,
+      "cached_prompt_tokens": 0,
+      "finish_reason": "length",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 4440.6749,
+        "predicted_n": 512,
+        "predicted_per_second": 115.29778953194705,
+        "predicted_per_token_ms": 8.6731931640625,
+        "prompt_ms": 2749.9085999999998,
+        "prompt_n": 4104,
+        "prompt_per_second": 1492.4132387527354,
+        "prompt_per_token_ms": 0.6700557017543859
+      },
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 4104,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 4616
+      }
+    },
+    {
+      "label": "Flint",
+      "first_output_s": 2.8003834999981336,
+      "wall_s": 7.1229557000006025,
+      "output_tokens": 512,
+      "output_tokens_per_wall_s": 71.8802729602764,
+      "cached_prompt_tokens": 0,
+      "finish_reason": "length",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 4320.985000000001,
+        "predicted_n": 512,
+        "predicted_per_second": 118.49150135906511,
+        "predicted_per_token_ms": 8.439423828125001,
+        "prompt_ms": 2793.9937,
+        "prompt_n": 4104,
+        "prompt_per_second": 1468.8651588584469,
+        "prompt_per_token_ms": 0.6807976851851851
+      },
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 4104,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 4616
+      }
+    }
+  ],
+  "resources": [
+    {
+      "time": "2026-12-08T19:07:35.743658+08:00",
+      "gpu_used_MiB": 10965,
+      "gpu_free_MiB": 1046,
+      "ram_available_bytes": 16512143360
+    },
+    {
+      "time": "2026-12-08T19:07:37.783274+08:00",
+      "gpu_used_MiB": 10970,
+      "gpu_free_MiB": 1041,
+      "ram_available_bytes": 13552783360
+    },
+    {
+      "time": "2026-12-08T19:07:39.823048+08:00",
+      "gpu_used_MiB": 10990,
+      "gpu_free_MiB": 1021,
+      "ram_available_bytes": 12570963968
+    },
+    {
+      "time": "2026-12-08T19:07:41.862490+08:00",
+      "gpu_used_MiB": 11009,
+      "gpu_free_MiB": 1002,
+      "ram_available_bytes": 11827003392
+    },
+    {
+      "time": "2026-12-08T19:07:43.902058+08:00",
+      "gpu_used_MiB": 11008,
+      "gpu_free_MiB": 1003,
+      "ram_available_bytes": 11430354944
+    },
+    {
+      "time": "2026-12-08T19:07:45.941733+08:00",
+      "gpu_used_MiB": 11104,
+      "gpu_free_MiB": 907,
+      "ram_available_bytes": 10986688512
+    },
+    {
+      "time": "2026-12-08T19:07:47.982064+08:00",
+      "gpu_used_MiB": 11029,
+      "gpu_free_MiB": 982,
+      "ram_available_bytes": 10993893376
+    },
+    {
+      "time": "2026-12-08T19:07:50.021888+08:00",
+      "gpu_used_MiB": 11029,
+      "gpu_free_MiB": 982,
+      "ram_available_bytes": 10711928832
+    },
+    {
+      "time": "2026-12-08T19:07:52.064836+08:00",
+      "gpu_used_MiB": 11112,
+      "gpu_free_MiB": 899,
+      "ram_available_bytes": 10498469888
+    },
+    {
+      "time": "2026-12-08T19:07:54.103152+08:00",
+      "gpu_used_MiB": 11116,
+      "gpu_free_MiB": 895,
+      "ram_available_bytes": 10358669312
+    },
+    {
+      "time": "2026-12-08T19:07:56.142598+08:00",
+      "gpu_used_MiB": 11116,
+      "gpu_free_MiB": 895,
+      "ram_available_bytes": 10484445184
+    },
+    {
+      "time": "2026-12-08T19:07:58.179431+08:00",
+      "gpu_used_MiB": 11114,
+      "gpu_free_MiB": 897,
+      "ram_available_bytes": 10378526720
+    },
+    {
+      "time": "2026-12-08T19:08:00.217105+08:00",
+      "gpu_used_MiB": 11106,
+      "gpu_free_MiB": 905,
+      "ram_available_bytes": 10244886528
+    },
+    {
+      "time": "2026-12-08T19:08:02.255584+08:00",
+      "gpu_used_MiB": 11032,
+      "gpu_free_MiB": 979,
+      "ram_available_bytes": 10310987776
+    },
+    {
+      "time": "2026-12-08T19:08:04.294362+08:00",
+      "gpu_used_MiB": 11112,
+      "gpu_free_MiB": 899,
+      "ram_available_bytes": 10243473408
+    }
+  ],
+  "warmup": {
+    "label": "Maple",
+    "first_output_s": 4.079035500002647,
+    "wall_s": 8.732491100003244,
+    "output_tokens": 512,
+    "output_tokens_per_wall_s": 58.631608568122076,
+    "cached_prompt_tokens": 0,
+    "finish_reason": "length",
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 4652.0878999999995,
+      "predicted_n": 512,
+      "predicted_per_second": 110.05810960708632,
+      "predicted_per_token_ms": 9.086109179687499,
+      "prompt_ms": 4061.7656,
+      "prompt_n": 4104,
+      "prompt_per_second": 1010.3980397096277,
+      "prompt_per_token_ms": 0.9897089668615985
+    },
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 4104,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 4616
+    }
+  },
+  "median": {
+    "first_output_s": 2.8003834999981336,
+    "wall_s": 7.19863229999828,
+    "output_tokens_per_wall_s": 71.12462182574909,
+    "generation_tokens_per_s": 118.49150135906511
+  }
+}

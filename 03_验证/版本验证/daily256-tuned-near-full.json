@@ -1,0 +1,977 @@
+{
+  "started_at": "2026-12-08T19:35:54.667121+08:00",
+  "model": {
+    "created": 1796729750,
+    "id": "qwen4-local",
+    "meta": {
+      "n_ctx": 262144,
+      "n_ctx_train": 1048576,
+      "reasoning_effort": [
+        "off",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    "object": "model",
+    "owned_by": "strata"
+  },
+  "target_content_tokens": 261632,
+  "content_tokens": 261604,
+  "ledger_rows": 5695,
+  "reply_limit": 128,
+  "record_depth_percent": {
+    "ORCHID": 1,
+    "LANTERN": 50,
+    "GLACIER": 99
+  },
+  "expected": {
+    "ORCHID": "KM7Q-2849",
+    "LANTERN": "TF3V-6915",
+    "GLACIER": "BX8N-4372"
+  },
+  "resources": [
+    {
+      "time": "2026-12-08T19:35:54.717963+08:00",
+      "gpu_used_MiB": 8285,
+      "gpu_free_MiB": 3726,
+      "ram_available_bytes": 11571359744
+    },
+    {
+      "time": "2026-12-08T19:35:56.757936+08:00",
+      "gpu_used_MiB": 8430,
+      "gpu_free_MiB": 3581,
+      "ram_available_bytes": 9444143104
+    },
+    {
+      "time": "2026-12-08T19:35:58.798599+08:00",
+      "gpu_used_MiB": 8443,
+      "gpu_free_MiB": 3568,
+      "ram_available_bytes": 6852718592
+    },
+    {
+      "time": "2026-12-08T19:36:00.839688+08:00",
+      "gpu_used_MiB": 8427,
+      "gpu_free_MiB": 3584,
+      "ram_available_bytes": 5906010112
+    },
+    {
+      "time": "2026-12-08T19:36:02.879187+08:00",
+      "gpu_used_MiB": 8447,
+      "gpu_free_MiB": 3564,
+      "ram_available_bytes": 5765304320
+    },
+    {
+      "time": "2026-12-08T19:36:04.920247+08:00",
+      "gpu_used_MiB": 8424,
+      "gpu_free_MiB": 3587,
+      "ram_available_bytes": 5711536128
+    },
+    {
+      "time": "2026-12-08T19:36:06.961407+08:00",
+      "gpu_used_MiB": 8419,
+      "gpu_free_MiB": 3592,
+      "ram_available_bytes": 5673766912
+    },
+    {
+      "time": "2026-12-08T19:36:09.001720+08:00",
+      "gpu_used_MiB": 8415,
+      "gpu_free_MiB": 3596,
+      "ram_available_bytes": 5622566912
+    },
+    {
+      "time": "2026-12-08T19:36:11.039918+08:00",
+      "gpu_used_MiB": 8417,
+      "gpu_free_MiB": 3594,
+      "ram_available_bytes": 5625524224
+    },
+    {
+      "time": "2026-12-08T19:36:13.085206+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5601296384
+    },
+    {
+      "time": "2026-12-08T19:36:15.124139+08:00",
+      "gpu_used_MiB": 8430,
+      "gpu_free_MiB": 3581,
+      "ram_available_bytes": 5597237248
+    },
+    {
+      "time": "2026-12-08T19:36:17.162929+08:00",
+      "gpu_used_MiB": 8419,
+      "gpu_free_MiB": 3592,
+      "ram_available_bytes": 5525549056
+    },
+    {
+      "time": "2026-12-08T19:36:19.201192+08:00",
+      "gpu_used_MiB": 8415,
+      "gpu_free_MiB": 3596,
+      "ram_available_bytes": 5535830016
+    },
+    {
+      "time": "2026-12-08T19:36:21.240669+08:00",
+      "gpu_used_MiB": 8417,
+      "gpu_free_MiB": 3594,
+      "ram_available_bytes": 5593509888
+    },
+    {
+      "time": "2026-12-08T19:36:23.280731+08:00",
+      "gpu_used_MiB": 8455,
+      "gpu_free_MiB": 3556,
+      "ram_available_bytes": 5555150848
+    },
+    {
+      "time": "2026-12-08T19:36:25.322408+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5531484160
+    },
+    {
+      "time": "2026-12-08T19:36:27.359992+08:00",
+      "gpu_used_MiB": 8422,
+      "gpu_free_MiB": 3589,
+      "ram_available_bytes": 5499682816
+    },
+    {
+      "time": "2026-12-08T19:36:29.403396+08:00",
+      "gpu_used_MiB": 8416,
+      "gpu_free_MiB": 3595,
+      "ram_available_bytes": 5404721152
+    },
+    {
+      "time": "2026-12-08T19:36:31.443482+08:00",
+      "gpu_used_MiB": 8416,
+      "gpu_free_MiB": 3595,
+      "ram_available_bytes": 5416267776
+    },
+    {
+      "time": "2026-12-08T19:36:33.482229+08:00",
+      "gpu_used_MiB": 8416,
+      "gpu_free_MiB": 3595,
+      "ram_available_bytes": 5564080128
+    },
+    {
+      "time": "2026-12-08T19:36:35.524083+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5440692224
+    },
+    {
+      "time": "2026-12-08T19:36:37.564897+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5282385920
+    },
+    {
+      "time": "2026-12-08T19:36:39.605064+08:00",
+      "gpu_used_MiB": 8438,
+      "gpu_free_MiB": 3573,
+      "ram_available_bytes": 5508567040
+    },
+    {
+      "time": "2026-12-08T19:36:41.643807+08:00",
+      "gpu_used_MiB": 8468,
+      "gpu_free_MiB": 3543,
+      "ram_available_bytes": 5619310592
+    },
+    {
+      "time": "2026-12-08T19:36:43.682318+08:00",
+      "gpu_used_MiB": 8451,
+      "gpu_free_MiB": 3560,
+      "ram_available_bytes": 5649494016
+    },
+    {
+      "time": "2026-12-08T19:36:45.719839+08:00",
+      "gpu_used_MiB": 8437,
+      "gpu_free_MiB": 3574,
+      "ram_available_bytes": 5722337280
+    },
+    {
+      "time": "2026-12-08T19:36:47.759243+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5713031168
+    },
+    {
+      "time": "2026-12-08T19:36:49.799612+08:00",
+      "gpu_used_MiB": 8450,
+      "gpu_free_MiB": 3561,
+      "ram_available_bytes": 5672796160
+    },
+    {
+      "time": "2026-12-08T19:36:51.836732+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5702569984
+    },
+    {
+      "time": "2026-12-08T19:36:53.874087+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5680267264
+    },
+    {
+      "time": "2026-12-08T19:36:55.910855+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5682909184
+    },
+    {
+      "time": "2026-12-08T19:36:57.951319+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5677338624
+    },
+    {
+      "time": "2026-12-08T19:36:59.992122+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5675700224
+    },
+    {
+      "time": "2026-12-08T19:37:02.029340+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5700194304
+    },
+    {
+      "time": "2026-12-08T19:37:04.066190+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5673193472
+    },
+    {
+      "time": "2026-12-08T19:37:06.109571+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5680033792
+    },
+    {
+      "time": "2026-12-08T19:37:08.148439+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5801672704
+    },
+    {
+      "time": "2026-12-08T19:37:10.184936+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5692018688
+    },
+    {
+      "time": "2026-12-08T19:37:12.222889+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5701283840
+    },
+    {
+      "time": "2026-12-08T19:37:14.258435+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5678219264
+    },
+    {
+      "time": "2026-12-08T19:37:16.298545+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5668392960
+    },
+    {
+      "time": "2026-12-08T19:37:18.336838+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5696274432
+    },
+    {
+      "time": "2026-12-08T19:37:20.375185+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5681299456
+    },
+    {
+      "time": "2026-12-08T19:37:22.410758+08:00",
+      "gpu_used_MiB": 8445,
+      "gpu_free_MiB": 3566,
+      "ram_available_bytes": 5692850176
+    },
+    {
+      "time": "2026-12-08T19:37:24.449828+08:00",
+      "gpu_used_MiB": 8449,
+      "gpu_free_MiB": 3562,
+      "ram_available_bytes": 5702336512
+    },
+    {
+      "time": "2026-12-08T19:37:26.488459+08:00",
+      "gpu_used_MiB": 8426,
+      "gpu_free_MiB": 3585,
+      "ram_available_bytes": 5694271488
+    },
+    {
+      "time": "2026-12-08T19:37:28.528221+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5689327616
+    },
+    {
+      "time": "2026-12-08T19:37:30.567753+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5645402112
+    },
+    {
+      "time": "2026-12-08T19:37:32.607462+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5644955648
+    },
+    {
+      "time": "2026-12-08T19:37:34.645008+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5661294592
+    },
+    {
+      "time": "2026-12-08T19:37:36.684350+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5503680512
+    },
+    {
+      "time": "2026-12-08T19:37:38.722565+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5463572480
+    },
+    {
+      "time": "2026-12-08T19:37:40.759313+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5475688448
+    },
+    {
+      "time": "2026-12-08T19:37:42.797752+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5425295360
+    },
+    {
+      "time": "2026-12-08T19:37:44.839832+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5113364480
+    },
+    {
+      "time": "2026-12-08T19:37:46.878688+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5125857280
+    },
+    {
+      "time": "2026-12-08T19:37:48.915947+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5108752384
+    },
+    {
+      "time": "2026-12-08T19:37:50.972204+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5074022400
+    },
+    {
+      "time": "2026-12-08T19:37:53.008516+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5073645568
+    },
+    {
+      "time": "2026-12-08T19:37:55.045142+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5069045760
+    },
+    {
+      "time": "2026-12-08T19:37:57.086446+08:00",
+      "gpu_used_MiB": 8430,
+      "gpu_free_MiB": 3581,
+      "ram_available_bytes": 4997808128
+    },
+    {
+      "time": "2026-12-08T19:37:59.122602+08:00",
+      "gpu_used_MiB": 8422,
+      "gpu_free_MiB": 3589,
+      "ram_available_bytes": 5010231296
+    },
+    {
+      "time": "2026-12-08T19:38:01.161075+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5010092032
+    },
+    {
+      "time": "2026-12-08T19:38:03.200193+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5074923520
+    },
+    {
+      "time": "2026-12-08T19:38:05.238892+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5020413952
+    },
+    {
+      "time": "2026-12-08T19:38:07.273607+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5072654336
+    },
+    {
+      "time": "2026-12-08T19:38:09.310713+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5065437184
+    },
+    {
+      "time": "2026-12-08T19:38:11.345866+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5029715968
+    },
+    {
+      "time": "2026-12-08T19:38:13.381715+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5046280192
+    },
+    {
+      "time": "2026-12-08T19:38:15.416940+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5136101376
+    },
+    {
+      "time": "2026-12-08T19:38:17.453650+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5192417280
+    },
+    {
+      "time": "2026-12-08T19:38:19.490922+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5189079040
+    },
+    {
+      "time": "2026-12-08T19:38:21.528881+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5169045504
+    },
+    {
+      "time": "2026-12-08T19:38:23.565118+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5130051584
+    },
+    {
+      "time": "2026-12-08T19:38:25.603647+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5198987264
+    },
+    {
+      "time": "2026-12-08T19:38:27.638870+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5103185920
+    },
+    {
+      "time": "2026-12-08T19:38:29.675760+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5087313920
+    },
+    {
+      "time": "2026-12-08T19:38:31.713876+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5127954432
+    },
+    {
+      "time": "2026-12-08T19:38:33.751102+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5120847872
+    },
+    {
+      "time": "2026-12-08T19:38:35.788603+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5100404736
+    },
+    {
+      "time": "2026-12-08T19:38:37.826080+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5070311424
+    },
+    {
+      "time": "2026-12-08T19:38:39.861550+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5196541952
+    },
+    {
+      "time": "2026-12-08T19:38:41.897479+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5224271872
+    },
+    {
+      "time": "2026-12-08T19:38:43.935516+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5186981888
+    },
+    {
+      "time": "2026-12-08T19:38:45.973582+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5167063040
+    },
+    {
+      "time": "2026-12-08T19:38:48.012290+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5150126080
+    },
+    {
+      "time": "2026-12-08T19:38:50.049724+08:00",
+      "gpu_used_MiB": 8442,
+      "gpu_free_MiB": 3569,
+      "ram_available_bytes": 5152473088
+    },
+    {
+      "time": "2026-12-08T19:38:52.085751+08:00",
+      "gpu_used_MiB": 8422,
+      "gpu_free_MiB": 3589,
+      "ram_available_bytes": 5181825024
+    },
+    {
+      "time": "2026-12-08T19:38:54.124864+08:00",
+      "gpu_used_MiB": 8442,
+      "gpu_free_MiB": 3569,
+      "ram_available_bytes": 5184155648
+    },
+    {
+      "time": "2026-12-08T19:38:56.160072+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5169528832
+    },
+    {
+      "time": "2026-12-08T19:38:58.199182+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5192548352
+    },
+    {
+      "time": "2026-12-08T19:39:00.239232+08:00",
+      "gpu_used_MiB": 8428,
+      "gpu_free_MiB": 3583,
+      "ram_available_bytes": 5159911424
+    },
+    {
+      "time": "2026-12-08T19:39:02.276484+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5172641792
+    },
+    {
+      "time": "2026-12-08T19:39:04.313324+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5171507200
+    },
+    {
+      "time": "2026-12-08T19:39:06.351970+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5190586368
+    },
+    {
+      "time": "2026-12-08T19:39:08.388761+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5346127872
+    },
+    {
+      "time": "2026-12-08T19:39:10.426585+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5377060864
+    },
+    {
+      "time": "2026-12-08T19:39:12.466347+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5388713984
+    },
+    {
+      "time": "2026-12-08T19:39:14.502571+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5366312960
+    },
+    {
+      "time": "2026-12-08T19:39:16.537465+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5419450368
+    },
+    {
+      "time": "2026-12-08T19:39:18.576735+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5419106304
+    },
+    {
+      "time": "2026-12-08T19:39:20.613753+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5376282624
+    },
+    {
+      "time": "2026-12-08T19:39:22.649374+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5398409216
+    },
+    {
+      "time": "2026-12-08T19:39:24.683871+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5383442432
+    },
+    {
+      "time": "2026-12-08T19:39:26.720226+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5380755456
+    },
+    {
+      "time": "2026-12-08T19:39:28.757498+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5403918336
+    },
+    {
+      "time": "2026-12-08T19:39:30.795266+08:00",
+      "gpu_used_MiB": 8450,
+      "gpu_free_MiB": 3561,
+      "ram_available_bytes": 5339787264
+    },
+    {
+      "time": "2026-12-08T19:39:32.834430+08:00",
+      "gpu_used_MiB": 8450,
+      "gpu_free_MiB": 3561,
+      "ram_available_bytes": 5326737408
+    },
+    {
+      "time": "2026-12-08T19:39:34.872684+08:00",
+      "gpu_used_MiB": 8426,
+      "gpu_free_MiB": 3585,
+      "ram_available_bytes": 5414502400
+    },
+    {
+      "time": "2026-12-08T19:39:36.909080+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5392162816
+    },
+    {
+      "time": "2026-12-08T19:39:38.946248+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5461041152
+    },
+    {
+      "time": "2026-12-08T19:39:40.983241+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5402054656
+    },
+    {
+      "time": "2026-12-08T19:39:43.021139+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5429993472
+    },
+    {
+      "time": "2026-12-08T19:39:45.057536+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5460426752
+    },
+    {
+      "time": "2026-12-08T19:39:47.092735+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5454585856
+    },
+    {
+      "time": "2026-12-08T19:39:49.131340+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5454602240
+    },
+    {
+      "time": "2026-12-08T19:39:51.170523+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5383192576
+    },
+    {
+      "time": "2026-12-08T19:39:53.208970+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5460357120
+    },
+    {
+      "time": "2026-12-08T19:39:55.246460+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5448253440
+    },
+    {
+      "time": "2026-12-08T19:39:57.282719+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5370179584
+    },
+    {
+      "time": "2026-12-08T19:39:59.319503+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5430308864
+    },
+    {
+      "time": "2026-12-08T19:40:01.357913+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5399191552
+    },
+    {
+      "time": "2026-12-08T19:40:03.393922+08:00",
+      "gpu_used_MiB": 8450,
+      "gpu_free_MiB": 3561,
+      "ram_available_bytes": 5398482944
+    },
+    {
+      "time": "2026-12-08T19:40:05.429931+08:00",
+      "gpu_used_MiB": 8432,
+      "gpu_free_MiB": 3579,
+      "ram_available_bytes": 5374304256
+    },
+    {
+      "time": "2026-12-08T19:40:07.465827+08:00",
+      "gpu_used_MiB": 8426,
+      "gpu_free_MiB": 3585,
+      "ram_available_bytes": 5414563840
+    },
+    {
+      "time": "2026-12-08T19:40:09.503329+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5476237312
+    },
+    {
+      "time": "2026-12-08T19:40:11.541805+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5455740928
+    },
+    {
+      "time": "2026-12-08T19:40:13.579171+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5465473024
+    },
+    {
+      "time": "2026-12-08T19:40:15.616374+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5454671872
+    },
+    {
+      "time": "2026-12-08T19:40:17.654719+08:00",
+      "gpu_used_MiB": 8418,
+      "gpu_free_MiB": 3593,
+      "ram_available_bytes": 5470470144
+    },
+    {
+      "time": "2026-12-08T19:40:19.690228+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5454725120
+    },
+    {
+      "time": "2026-12-08T19:40:21.731181+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5414965248
+    },
+    {
+      "time": "2026-12-08T19:40:23.769350+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5402480640
+    },
+    {
+      "time": "2026-12-08T19:40:25.809373+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5427953664
+    },
+    {
+      "time": "2026-12-08T19:40:27.846121+08:00",
+      "gpu_used_MiB": 8446,
+      "gpu_free_MiB": 3565,
+      "ram_available_bytes": 5418119168
+    },
+    {
+      "time": "2026-12-08T19:40:29.883603+08:00",
+      "gpu_used_MiB": 8450,
+      "gpu_free_MiB": 3561,
+      "ram_available_bytes": 5393321984
+    },
+    {
+      "time": "2026-12-08T19:40:31.922619+08:00",
+      "gpu_used_MiB": 8432,
+      "gpu_free_MiB": 3579,
+      "ram_available_bytes": 5402963968
+    },
+    {
+      "time": "2026-12-08T19:40:33.958783+08:00",
+      "gpu_used_MiB": 8426,
+      "gpu_free_MiB": 3585,
+      "ram_available_bytes": 5451325440
+    },
+    {
+      "time": "2026-12-08T19:40:35.994173+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5440212992
+    },
+    {
+      "time": "2026-12-08T19:40:38.029440+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5444907008
+    },
+    {
+      "time": "2026-12-08T19:40:40.065440+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5452922880
+    },
+    {
+      "time": "2026-12-08T19:40:42.103819+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5440716800
+    },
+    {
+      "time": "2026-12-08T19:40:44.142230+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5390381056
+    },
+    {
+      "time": "2026-12-08T19:40:46.181201+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5571993600
+    },
+    {
+      "time": "2026-12-08T19:40:48.216971+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5722279936
+    },
+    {
+      "time": "2026-12-08T19:40:50.253313+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5741907968
+    },
+    {
+      "time": "2026-12-08T19:40:52.292032+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5726679040
+    },
+    {
+      "time": "2026-12-08T19:40:54.326936+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5725401088
+    },
+    {
+      "time": "2026-12-08T19:40:56.366495+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5669027840
+    },
+    {
+      "time": "2026-12-08T19:40:58.405558+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5723832320
+    },
+    {
+      "time": "2026-12-08T19:41:00.444632+08:00",
+      "gpu_used_MiB": 8435,
+      "gpu_free_MiB": 3576,
+      "ram_available_bytes": 5656436736
+    },
+    {
+      "time": "2026-12-08T19:41:02.482924+08:00",
+      "gpu_used_MiB": 8420,
+      "gpu_free_MiB": 3591,
+      "ram_available_bytes": 5672325120
+    }
+  ],
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 261627,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 261665
+  },
+  "timings": {
+    "cache_n": 0,
+    "predicted_ms": 808.3679000000001,
+    "predicted_n": 38,
+    "predicted_per_second": 47.008299067788315,
+    "predicted_per_token_ms": 21.27283947368421,
+    "prompt_ms": 307742.8441,
+    "prompt_n": 261627,
+    "prompt_per_second": 850.1481188462183,
+    "prompt_per_token_ms": 1.1762656151696882
+  },
+  "first_output_s": 308.06551110000146,
+  "finish_reason": "stop",
+  "wall_s": 308.8752229999991,
+  "response": "ORCHID: KM7Q-2849\nLANTERN: TF3V-6915\nGLACIER: BX8N-4372",
+  "recall": {
+    "ORCHID": true,
+    "LANTERN": true,
+    "GLACIER": true
+  },
+  "window_fraction": 0.9980278015136719,
+  "cached_prompt_tokens": 0
+}

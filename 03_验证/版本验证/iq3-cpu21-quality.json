@@ -1,0 +1,32 @@
+{
+  "code": {
+    "passed": true,
+    "cases_passed": 4,
+    "response": "```python\ndef unique_labels(labels):\n    seen = set()\n    result = []\n    for label in labels:\n        key = label.casefold()\n        if key not in seen:\n            seen.add(key)\n            result.append(label)\n    return result\n```",
+    "error": ""
+  },
+  "tool": {
+    "passed": true,
+    "response": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "type": "function",
+          "function": {
+            "name": "replace_text",
+            "arguments": "{\"path\":\"sample.txt\",\"old_string\":\"obsolete\",\"new_string\":\"\"}"
+          },
+          "id": "XH0D56mEx28kynL9pouuSRCNwq7YkguU"
+        }
+      ]
+    }
+  },
+  "tool_round_trip": {
+    "passed": true,
+    "response": {
+      "role": "assistant",
+      "content": "DONE"
+    }
+  }
+}

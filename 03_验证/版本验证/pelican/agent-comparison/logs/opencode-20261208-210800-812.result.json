@@ -1,0 +1,8 @@
+{
+  "agent": "opencode",
+  "model": "qwen4-local",
+  "seconds": 38.26,
+  "exit_code": 0,
+  "output_directory": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\opencode",
+  "html_exists": true
+}

@@ -1,0 +1,34 @@
+{
+    "providers":  {
+                      "strata":  {
+                                     "baseUrl":  "http://127.0.0.1:8080/v1",
+                                     "api":  "openai-completions",
+                                     "apiKey":  "local",
+                                     "models":  [
+                                                    {
+                                                        "id":  "qwen4-local",
+                                                        "name":  "Qwen4 Local (256K)",
+                                                        "reasoning":  true,
+                                                        "input":  [
+                                                                      "text"
+                                                                  ],
+                                                        "cost":  {
+                                                                     "input":  0,
+                                                                     "output":  0,
+                                                                     "cacheRead":  0,
+                                                                     "cacheWrite":  0
+                                                                 },
+                                                        "contextWindow":  262144,
+                                                        "maxTokens":  12288,
+                                                        "compat":  {
+                                                                       "supportsStore":  false,
+                                                                       "supportsDeveloperRole":  false,
+                                                                       "supportsReasoningEffort":  false,
+                                                                       "maxTokensField":  "max_tokens",
+                                                                       "thinkingFormat":  "qwen-chat-template"
+                                                                   }
+                                                    }
+                                                ]
+                                 }
+                  }
+}

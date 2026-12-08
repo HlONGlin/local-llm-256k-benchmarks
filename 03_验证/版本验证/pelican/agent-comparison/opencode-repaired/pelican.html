@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican Riding a Bicycle</title>
+<style>
+html,body{margin:0;min-height:100vh;background:#0e2a3d;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif}
+main{width:100%;max-width:390px}
+svg{display:block;width:100%;height:auto}
+button{display:block;margin:12px auto;padding:9px 24px;font:600 16px system-ui;border:0;border-radius:99px;background:#ffd23f;color:#212;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 390 300" role="img" aria-label="Animated scene: a long-beaked pelican rides a bicycle while spoked wheels spin, legs pump the pedals, and clouds, hills and road markings drift past.">
+<defs>
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd4f5"/><stop offset="1" stop-color="#eaf9ff"/></linearGradient>
+<g id="wh"><circle r="40" fill="none" stroke="#26323c" stroke-width="6"/><circle r="32" fill="none" stroke="#90a4ae" stroke-width="2"/><path d="M-32 0H32M0-32V32M-23-23L23 23M-23 23L23-23" stroke="#78909c" stroke-width="2"/><circle r="5" fill="#37474f"/></g>
+<g id="cl" fill="#fff" opacity=".92"><ellipse rx="26" ry="12"/><ellipse cx="-19" cy="4" rx="15" ry="9"/><ellipse cx="19" cy="4" rx="15" ry="9"/></g>
+<path id="hl" d="M0 208Q55 146 118 208Q175 156 235 208Q305 136 390 208V214H0Z" fill="#a5d6a0"/>
+<path id="tf" d="M0 0v-9M5 0v-6M10 0v-8"/>
+</defs>
+<rect width="390" height="300" fill="url(#sg)"/>
+<circle cx="328" cy="46" r="30" fill="#ffe082" opacity=".4"/><circle cx="328" cy="46" r="21" fill="#ffd54f"/>
+<use id="c1" href="#cl"/><use id="c2" href="#cl"/><use id="c3" href="#cl"/>
+<g id="hg"><use href="#hl"/><use href="#hl" x="390"/></g>
+<rect y="206" width="390" height="46" fill="#82c785"/>
+<g id="tg" stroke="#3f7d42" stroke-width="2.5" stroke-linecap="round"><use href="#tf" x="30" y="247"/><use href="#tf" x="160" y="247"/><use href="#tf" x="290" y="247"/><use href="#tf" x="390" y="247"/></g>
+<rect y="248" width="390" height="52" fill="#546e7a"/>
+<line id="rd" x1="0" y1="277" x2="390" y2="277" stroke="#ffd54f" stroke-width="4" stroke-dasharray="26 16"/>
+<ellipse cx="195" cy="259" rx="95" ry="6" fill="#000" opacity=".15"/>
+<g id="p2" fill="#111"><rect x="-6" y="-2" width="12" height="5" rx="2"/></g>
+<path id="lf" fill="none" stroke="#d98a1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="bike">
+<g id="wR"><use href="#wh"/></g><g id="wF"><use href="#wh"/></g>
+<path d="M135 215L195 213L162 152L135 215M195 213L243 148L162 152M243 148L255 215" fill="none" stroke="#e53935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243 148L250 135" stroke="#e53935" stroke-width="5" stroke-linecap="round"/>
+<path d="M243 135h15" stroke="#26323c" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="160" cy="149" rx="14" ry="5" fill="#26323c"/>
+<circle cx="195" cy="213" r="9" fill="none" stroke="#455a64" stroke-width="3"/>
+<path d="M137 208L192 205M137 222L192 221" stroke="#455a64" stroke-width="2"/>
+</g>
+<line id="a1" x1="195" y1="213" x2="209" y2="213" stroke="#26323c" stroke-width="4" stroke-linecap="round"/>
+<line id="a2" x1="195" y1="213" x2="181" y2="213" stroke="#26323c" stroke-width="4" stroke-linecap="round"/>
+<g id="p1" fill="#111"><rect x="-6" y="-2" width="12" height="5" rx="2"/></g>
+<g id="bird">
+<path d="M122 116L94 102L112 130Z" fill="#eceff1"/>
+<ellipse cx="150" cy="128" rx="36" ry="25" fill="#fff" stroke="#cfd8dc" stroke-width="2" transform="rotate(-8 150 128)"/>
+<path d="M170 116Q206 122 240 137" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+<path d="M130 120Q148 142 174 132Q158 116 130 120Z" fill="#eceff1" stroke="#cfd8dc"/>
+<path d="M164 112Q186 96 197 83" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+<circle cx="201" cy="79" r="12" fill="#fff"/>
+<path d="M207 71L293 91L207 84Z" fill="#f9a825"/>
+<path d="M207 84C236 113 269 106 293 91Z" fill="#fbc02d"/>
+<circle cx="204" cy="75" r="2.6" fill="#26323c"/>
+</g>
+<path id="ln" fill="none" stroke="#f9a825" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<button id="btn" type="button" aria-pressed="false">Pause</button>
+</main>
+<script>
+const $=i=>document.getElementById(i),A1=$('a1'),A2=$('a2'),P1=$('p1'),P2=$('p2'),WR=$('wR'),WF=$('wF'),LF=$('lf'),LN=$('ln'),BD=$('bird'),HG=$('hg'),TG=$('tg'),RD=$('rd'),B=$('btn'),CL=[$('c1'),$('c2'),$('c3')];
+const BB=[195,213],CR=14;
+function leg(hx,hy,px,py){const dx=px-hx,dy=py-hy,d=Math.min(Math.hypot(dx,dy),85.5),A=(1764-1936+d*d)/(2*d),H=Math.sqrt(Math.max(0,1764-A*A)),mx=hx+dx*A/d,my=hy+dy*A/d;return`M${hx} ${hy}L${(mx+dy/d*H).toFixed(1)} ${(my-dx/d*H).toFixed(1)}L${px.toFixed(1)} ${py.toFixed(1)}`}
+function draw(t){const a=t*3.8,b=Math.sin(t*6.5)*1.6,c=Math.cos(a)*CR,s=Math.sin(a)*CR,x1=BB[0]+c,y1=BB[1]+s,x2=BB[0]-c,y2=BB[1]-s,w=a*126.05;
+A1.setAttribute('x2',x1);A1.setAttribute('y2',y1);A2.setAttribute('x2',x2);A2.setAttribute('y2',y2);
+P1.setAttribute('transform',`translate(${x1} ${y1})`);P2.setAttribute('transform',`translate(${x2} ${y2})`);
+WR.setAttribute('transform',`translate(135 215)rotate(${w})`);WF.setAttribute('transform',`translate(255 215)rotate(${w})`);
+LF.setAttribute('d',leg(163,153+b,x2,y2));LN.setAttribute('d',leg(169,151+b,x1,y1));
+BD.setAttribute('transform',`translate(0 ${b.toFixed(2)})`);
+HG.setAttribute('transform',`translate(${(-t*50%390).toFixed(1)} 0)`);
+TG.setAttribute('transform',`translate(${(-t*240%390).toFixed(1)} 0)`);
+RD.setAttribute('stroke-dashoffset',(t*330%42).toFixed(1));
+const k=[[10,50,1],[16,86,.7],[22,32,.85]];
+CL.forEach((e,i)=>{const[s0,y0,k0]=k[i];e.setAttribute('transform',`translate(${(((60+i*150-t*s0)%470+470)%470-40).toFixed(1)} ${y0})scale(${k0})`)});}
+let t=0,last=0,raf=0,run=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+function loop(ts){if(!last)last=ts;t+=Math.min(.05,(ts-last)/1000);last=ts;draw(t);raf=requestAnimationFrame(loop)}
+function sync(){B.textContent=run?'Pause':'Resume';B.setAttribute('aria-pressed',String(!run))}
+B.onclick=()=>{run=!run;sync();if(run){last=0;raf=requestAnimationFrame(loop)}else cancelAnimationFrame(raf)};
+sync();draw(0);if(run)raf=requestAnimationFrame(loop);
+</script>
+</body>
+</html>

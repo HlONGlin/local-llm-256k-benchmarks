@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pelican Riding a Bicycle</title><style>
+body{margin:0;background:#223;font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center}
+#ui{display:flex;gap:8px;padding:8px}
+button{font:600 14px system-ui;padding:8px 14px;border:0;border-radius:8px;background:#ffd166;color:#333;cursor:pointer}
+button[aria-pressed="true"]{background:#ef476f;color:#fff}
+svg{width:100%;max-width:390px;height:auto;display:block;background:#bfe6f8;border-radius:8px}
+</style></head><body>
+<div id="ui"><button id="pause" aria-pressed="false">Pause</button><button id="reverse" aria-pressed="false">Reverse direction</button></div>
+<svg id="rider" viewBox="0 0 390 300" role="img" aria-label="Animated pelican riding a bicycle">
+<defs><g id="tree"><rect x="-4" y="0" width="8" height="26" fill="#7a5230"/><circle cy="-14" r="19" fill="#3e8e46"/><circle cx="-13" cy="-3" r="12" fill="#4aa054"/><circle cx="13" cy="-3" r="12" fill="#357a3d"/></g>
+<g id="cloud" fill="#ffffff" opacity=".85"><ellipse rx="26" ry="10"/><ellipse cx="18" cy="-7" rx="16" ry="9"/><ellipse cx="-16" cy="-5" rx="14" ry="8"/></g></defs>
+<rect width="390" height="300" fill="#bfe6f8"/><circle cx="345" cy="42" r="22" fill="#ffd166"/>
+<g id="clouds"><use href="#cloud" x="70" y="60"/><use href="#cloud" x="210" y="42"/><use href="#cloud" x="330" y="72"/><use href="#cloud" x="460" y="60"/><use href="#cloud" x="600" y="42"/><use href="#cloud" x="720" y="72"/></g>
+<rect y="258" width="390" height="42" fill="#6aa84f"/>
+<g id="scen"><use href="#tree" x="60" y="232"/><use href="#tree" x="190" y="232"/><use href="#tree" x="320" y="232"/><use href="#tree" x="450" y="232"/><use href="#tree" x="580" y="232"/><use href="#tree" x="710" y="232"/></g>
+<path id="road" d="M0 272H390" stroke="#4c8a38" stroke-width="4" stroke-dasharray="18 14"/>
+<g id="flip"><g id="farleg"><path id="legF" fill="none" stroke="#c96a1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g stroke="#333" fill="none">
+<circle cx="115" cy="225" r="36" stroke-width="5"/><circle cx="255" cy="225" r="36" stroke-width="5"/>
+<circle cx="115" cy="225" r="29" stroke-width="1.5" stroke="#888"/><circle cx="255" cy="225" r="29" stroke-width="1.5" stroke="#888"/></g>
+<g id="s1" stroke="#999" stroke-width="2"><path d="M115 196v58M90 211l50 28M90 239l50-28"/></g>
+<g id="s2" stroke="#999" stroke-width="2"><path d="M255 196v58M230 211l50 28M230 239l50-28"/></g>
+<g stroke="#c1272d" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M185 225L142 163M185 225L246 168M144 166L244 166M185 225L115 225M142 166L115 225M246 166L255 225M245 166L241 149M233 147h16"/></g>
+<path d="M128 158h26" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<circle cx="185" cy="225" r="10" fill="none" stroke="#555" stroke-width="3"/><circle cx="115" cy="225" r="5" fill="#555"/>
+<line id="crk1" x1="185" y1="225" x2="200" y2="225" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line id="crk2" x1="185" y1="225" x2="170" y2="225" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle id="ped1" r="4" fill="#111"/><circle id="ped2" r="4" fill="#111"/>
+<path d="M104 118L78 104L100 130Z" fill="#e8e8e8"/>
+<ellipse cx="132" cy="128" rx="34" ry="25" fill="#fdfdfd" transform="rotate(-15 132 128)"/>
+<path d="M150 112Q168 104 172 92" fill="none" stroke="#fdfdfd" stroke-width="14" stroke-linecap="round"/>
+<circle cx="172" cy="90" r="13" fill="#fdfdfd"/>
+<path d="M182 86L244 100L182 98Z" fill="#f4a020"/>
+<path d="M182 98Q212 118 244 100" fill="#e88d12"/>
+<circle cx="176" cy="86" r="2.6" fill="#222"/>
+<path d="M118 118Q150 108 168 132Q146 150 116 140Z" fill="#d9d9d9"/>
+<path id="legN" fill="none" stroke="#f4a020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
+<script>
+const $=i=>document.getElementById(i);
+let t=0,dir=1,paused=false,last=0;
+const s1=$('s1'),s2=$('s2'),legN=$('legN'),legF=$('legF'),crk1=$('crk1'),crk2=$('crk2'),ped1=$('ped1'),ped2=$('ped2'),scen=$('scen'),clouds=$('clouds'),road=$('road'),flip=$('flip');
+function ik(hx,hy,fx,fy,l){let dx=fx-hx,dy=fy-hy,d=Math.hypot(dx,dy);d=Math.min(d,2*l-.5);const a=(d*d)/(2*d),h=Math.sqrt(Math.max(0,l*l-a*a)),mx=hx+a*dx/d,my=hy+a*dy/d;return'M'+hx+' '+hy+'L'+(mx+h*dy/d)+' '+(my-h*dx/d)+'L'+fx+' '+fy}
+function draw(){const a=t*340;
+s1.setAttribute('transform','rotate('+a+' 115 225)');s2.setAttribute('transform','rotate('+a+' 255 225)');
+const c=t*220*Math.PI/180,x1=185+15*Math.cos(c),y1=225+15*Math.sin(c),x2=185-15*Math.cos(c),y2=225-15*Math.sin(c);
+crk1.setAttribute('x2',x1);crk1.setAttribute('y2',y1);crk2.setAttribute('x2',x2);crk2.setAttribute('y2',y2);
+ped1.setAttribute('cx',x1);ped1.setAttribute('cy',y1);ped2.setAttribute('cx',x2);ped2.setAttribute('cy',y2);
+legN.setAttribute('d',ik(148,158,x1,y1,47));legF.setAttribute('d',ik(148,158,x2,y2,47));
+const off=((t*120)%390+390)%390;
+scen.setAttribute('transform','translate('+(-off)+' 0)');
+clouds.setAttribute('transform','translate('+(-off*.3)+' 0)');
+road.setAttribute('stroke-dashoffset',t*120);
+flip.setAttribute('transform',dir<0?'translate(390 0) scale(-1 1)':'')}
+function frame(ts){if(!paused&&last)t+=(ts-last)/1000*dir;last=ts;draw();requestAnimationFrame(frame)}
+$('pause').addEventListener('click',e=>{paused=!paused;e.target.textContent=paused?'Resume':'Pause';e.target.setAttribute('aria-pressed',paused)});
+$('reverse').addEventListener('click',e=>{dir*=-1;e.target.setAttribute('aria-pressed',dir<0);draw()});
+requestAnimationFrame(frame);
+</script></body></html>

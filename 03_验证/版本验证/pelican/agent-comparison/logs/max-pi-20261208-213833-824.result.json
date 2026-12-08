@@ -1,0 +1,9 @@
+{
+  "agent": "pi",
+  "model": "qwen4-local",
+  "max_effort": true,
+  "seconds": 235.56,
+  "exit_code": 0,
+  "output_directory": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\direction-variant\\pi",
+  "html_exists": true
+}

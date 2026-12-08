@@ -1,0 +1,64 @@
+{
+    "recorded_at":  "2026-12-08T21:45:19.7794694+08:00",
+    "runtime":  {
+                    "os":  "Microsoft Windows 10 专业版",
+                    "build":  "19045",
+                    "version":  "10.0.19045",
+                    "powershell":  "5.1.19041.6456",
+                    "node":  "v24.14.1",
+                    "python":  "Python 3.14.4",
+                    "orca":  "1.4.290",
+                    "opencode":  "1.19.6",
+                    "pi":  "1.8.0",
+                    "claude_code":  "2.1.332"
+                },
+    "cpu":  {
+                "Name":  "Intel(R) Core(TM) Ultra 7 265KF",
+                "NumberOfCores":  20,
+                "NumberOfLogicalProcessors":  20
+            },
+    "memory":  [
+                   {
+                       "Capacity":  17179869184,
+                       "ConfiguredClockSpeed":  4800
+                   },
+                   {
+                       "Capacity":  17179869184,
+                       "ConfiguredClockSpeed":  4800
+                   }
+               ],
+    "gpu":  [
+                {
+                    "name":  "NVIDIA GeForce RTX 4070",
+                    "memory.total [MiB]":  "12282 MiB",
+                    "driver_version":  "596.49",
+                    "pcie.link.gen.current":  "4",
+                    "pcie.link.width.current":  "16"
+                }
+            ],
+    "display":  {
+                    "CurrentHorizontalResolution":  2560,
+                    "CurrentVerticalResolution":  1440,
+                    "CurrentRefreshRate":  200
+                },
+    "storage":  {
+                    "FriendlyName":  "HYV2TBX4(2280)",
+                    "BusType":  "NVMe",
+                    "Size":  2048408248320
+                },
+    "server_command":  "\"\u003cproject\u003e\\02_部署\\RustingStrata-v1.7.0\\rustingstrata.exe\" \"serve\" \"--model\" \"\u003cproject\u003e\\02_部署\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf\" \"--addr\" \"127.0.0.1:8080\" \"--gpu\" \"--backend\" \"cuda\" \"--ctx\" \"262144\" \"--parallel\" \"1\" \"--chunk\" \"4096\" \"--threads\" \"12\" \"--kv\" \"q8\" \"--mtp\" \"3\" \"--vram-margin\" \"3584\" \"--cache-ram\" \"0\" \"--no-webui\" \"--mmproj\" \"none\" \"--alias\" \"qwen4-local\" \"--slot-save-path\" \"\u003cproject\u003e\\02_部署\\cache\\qwen4-35b-a3b-ud-iq4-xs-q8-256k\"",
+    "model":  {
+                  "id":  "qwen4-local",
+                  "owned_by":  "strata",
+                  "meta":  {
+                               "n_ctx":  262144,
+                               "n_ctx_train":  1048576,
+                               "reasoning_effort":  [
+                                                        "off",
+                                                        "low",
+                                                        "high",
+                                                        "xhigh"
+                                                    ]
+                           }
+              }
+}

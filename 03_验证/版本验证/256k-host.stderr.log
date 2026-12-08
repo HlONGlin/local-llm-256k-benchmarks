@@ -1,0 +1,5 @@
+[19:20:52] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[19:20:52] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[19:20:52] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[19:20:53] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[19:20:53] error: loading the model onto the GPU failed (if VRAM ran out: lower --ctx, add --kv q8, or close programs using VRAM): mapped host memory has a device address other than its host one (no UVA)

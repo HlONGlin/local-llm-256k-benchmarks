@@ -1,0 +1,47 @@
+{
+    "$schema":  "https://opencode.ai/config.json",
+    "model":  "strata/qwen4-local",
+    "small_model":  "strata/qwen4-local",
+    "autoupdate":  false,
+    "snapshot":  false,
+    "share":  "disabled",
+    "enabled_providers":  [
+                              "strata"
+                          ],
+    "provider":  {
+                     "strata":  {
+                                    "npm":  "@ai-sdk/openai-compatible",
+                                    "name":  "Local Strata",
+                                    "options":  {
+                                                    "baseURL":  "http://127.0.0.1:8080/v1",
+                                                    "apiKey":  "local"
+                                                },
+                                    "models":  {
+                                                   "qwen4-local":  {
+                                                                       "name":  "Qwen4 Local (256K)",
+                                                                       "limit":  {
+                                                                                     "context":  262144,
+                                                                                     "output":  12288
+                                                                                 },
+                                                                       "tool_call":  true,
+                                                                       "temperature":  true,
+                                                                       "reasoning":  false,
+                                                                       "options":  {
+                                                                                       "chat_template_kwargs":  {
+                                                                                                                    "enable_thinking":  false
+                                                                                                                },
+                                                                                       "reasoningEffort":  "off"
+                                                                                   }
+                                                                   }
+                                               }
+                                }
+                 },
+    "permission":  {
+                       "*":  "deny",
+                       "read":  "allow",
+                       "edit":  "allow",
+                       "glob":  "allow",
+                       "grep":  "allow",
+                       "list":  "allow"
+                   }
+}

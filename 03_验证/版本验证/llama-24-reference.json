@@ -1,0 +1,290 @@
+{
+  "model": "<project>\\02_部署\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+  "started_at": "2026-12-08T18:45:42.015394+08:00",
+  "prompt_tokens": 4086,
+  "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nThe following is an excerpt from a Python client module. Match its public API conventions.\n\nfrom collections.abc import Iterator\nfrom datetime import datetime\n\ndef list_customers(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/customers\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_accounts(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/accounts\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_invoices(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/invoices\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_projects(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/projects\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_orders(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/orders\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_memberships(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/memberships\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_products(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/products\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_payments(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/payments\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_refunds(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/refunds\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_events(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/events\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_shipments(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/shipments\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_locations(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/locations\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_subscriptions(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/subscriptions\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_permissions(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/permissions\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_audit_logs(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/audit_logs\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_tickets(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/tickets\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_groups(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/groups\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_reports(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/reports\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_revisions(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/revisions\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_devices(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/devices\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_assets(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/assets\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_alerts(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/alerts\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\ndef list_notes(client, *, account_id, created_after=None, active_only=False):\n    \"\"\"Yield matching records in the order returned by the service.\"\"\"\n    cursor = None\n    params = {\"account_id\": account_id, \"page_size\": 100}\n    if created_after is not None:\n        params[\"created_after\"] = created_after.isoformat()\n    while True:\n        response = client.get(\"/notes\", params={**params, \"cursor\": cursor})\n        response.raise_for_status()\n        page = response.json()\n        for item in page.get(\"results\", []):\n            if active_only and not item.get(\"active\", False):\n                continue\n            yield item\n        cursor = page.get(\"next_cursor\")\n        if not cursor:\n            return\n\n\nImplement a reusable paginated iterator and pytest tests in one Python code block. The iterator accepts a client,\npath, query params, and optional maximum number of items. Reject negative limits and do not request any page for\na zero limit. Preserve caller-owned params and item order. Detect repeated nonempty cursors and raise RuntimeError.\nKeep response errors visible to the caller. Include fake client tests for normal pagination, exact limit boundaries,\nan empty intermediate page with a continuation cursor, and a cursor cycle. Return code directly without explanation.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "response_tokens": 512,
+    "cache_prompt": false,
+    "ignore_eos": true
+  },
+  "warmup": {
+    "first_output_seconds": 30.690291899998556,
+    "wall_seconds": 31.49916949999897,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4086,
+      "prompt_ms": 30679.074,
+      "prompt_per_token_ms": 7.508339207048459,
+      "prompt_per_second": 133.18524542168385,
+      "predicted_n": 48,
+      "predicted_ms": 807.477,
+      "predicted_per_token_ms": 17.18036170212766,
+      "predicted_per_second": 58.20599224498035,
+      "draft_n": 45,
+      "draft_n_accepted": 31
+    },
+    "stop_type": "limit",
+    "code": "```python\nfrom collections.abc import Iterator\nfrom typing import Any, Dict, Optional\nimport pytest\n\n\nclass PaginatedIterator:\n    \"\"\"Reusable paginated iterator over a cursor-based API.\"\"\"\n\n    def __init__(\n       "
+  },
+  "rounds": [
+    {
+      "first_output_seconds": 18.31196700000146,
+      "wall_seconds": 47.41927990000113,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 4086,
+        "prompt_ms": 18309.876,
+        "prompt_per_token_ms": 4.481124816446402,
+        "prompt_per_second": 223.1582562328658,
+        "predicted_n": 512,
+        "predicted_ms": 29106.946,
+        "predicted_per_token_ms": 56.9607553816047,
+        "predicted_per_second": 17.555946955067014,
+        "draft_n": 423,
+        "draft_n_accepted": 369
+      },
+      "stop_type": "limit",
+      "code": "```python\nfrom collections.abc import Iterator\nfrom typing import Any, Dict, Optional\nimport pytest\n\n\nclass PaginatedIterator:\n    \"\"\"Reusable paginated iterator over a cursor-based API.\"\"\"\n\n    def __init__(\n        self,\n        client: Any,\n        path: str,\n        params: Optional[Dict[str, Any]] = None,\n        *,\n        limit: Optional[int] None,\n        page_size: int = 100,\n    ):\n        if limit is not None and limit < 0:\n            raise ValueError(\"limit must be non-negative\")\n        self._client = client\n        self._path = path\n        self._params = dict(params) if params else {}\n        self._limit = limit\n        self._page_size = page_size\n\n    def __iter__(self) -> Iterator[Dict[str, Any]]:\n        if self._limit is not None and self._limit == 0:\n            return\n        cursor: Optional[str] = None\n        yielded = 0\n        seen_cursors: set = set()\n\n        while True:\n            request_params = {**self._params, \"page_size\": self._page_size, \"cursor\": cursor}\n            response = self._client.get(self._path, params=request_params)\n            response.raise_for_status()\n            page = response.json()\n\n            next_cursor = page.get(\"next_cursor\")\n\n            # Detect repeated nonempty cursors (cycle detection)\n            if next_cursor:\n                if next_cursor in seen_cursors:\n                    raise RuntimeError(\n                        f\"Cursor cycle detected: cursor '{next_cursor}' was already seen\"\n                    )\n                seen_cursors.add(next_cursor)\n\n            for item in page.get(\"results\", []):\n                if self._limit is not None and yielded >= self._limit:\n                    return\n                yield item\n                yielded += 1\n\n            if not next_cursor:\n                return\n\n            cursor = next_cursor\n\n\ndef iter_paginated(\n    client: Any,\n    path: str,\n    params: Optional[Dict[str, Any]] = None,\n    *,\n    limit: Optional[int] = None,\n    page_size: int = 100,\n) -> Iterator[Dict[str, Any]]:\n    \"\"\"Convenience function returning a PaginatedIterator.\"\"\"\n    return PaginatedIterator(client, path"
+    }
+  ],
+  "resource_samples": [
+    {
+      "time": "2026-12-08T18:45:42.098130+08:00",
+      "gpu_used_MiB": 11048,
+      "gpu_free_MiB": 963,
+      "ram_available_bytes": 10644848640
+    },
+    {
+      "time": "2026-12-08T18:45:44.160104+08:00",
+      "gpu_used_MiB": 11036,
+      "gpu_free_MiB": 975,
+      "ram_available_bytes": 6446088192
+    },
+    {
+      "time": "2026-12-08T18:45:46.291376+08:00",
+      "gpu_used_MiB": 11082,
+      "gpu_free_MiB": 929,
+      "ram_available_bytes": 6275788800
+    },
+    {
+      "time": "2026-12-08T18:45:48.343742+08:00",
+      "gpu_used_MiB": 11076,
+      "gpu_free_MiB": 935,
+      "ram_available_bytes": 5866872832
+    },
+    {
+      "time": "2026-12-08T18:45:50.387952+08:00",
+      "gpu_used_MiB": 11128,
+      "gpu_free_MiB": 883,
+      "ram_available_bytes": 3404578816
+    },
+    {
+      "time": "2026-12-08T18:45:52.432587+08:00",
+      "gpu_used_MiB": 11066,
+      "gpu_free_MiB": 945,
+      "ram_available_bytes": 4247162880
+    },
+    {
+      "time": "2026-12-08T18:45:54.472274+08:00",
+      "gpu_used_MiB": 11138,
+      "gpu_free_MiB": 873,
+      "ram_available_bytes": 3608092672
+    },
+    {
+      "time": "2026-12-08T18:45:56.509806+08:00",
+      "gpu_used_MiB": 11124,
+      "gpu_free_MiB": 887,
+      "ram_available_bytes": 3287216128
+    },
+    {
+      "time": "2026-12-08T18:45:58.548184+08:00",
+      "gpu_used_MiB": 11158,
+      "gpu_free_MiB": 853,
+      "ram_available_bytes": 2696593408
+    },
+    {
+      "time": "2026-12-08T18:46:00.586919+08:00",
+      "gpu_used_MiB": 11114,
+      "gpu_free_MiB": 897,
+      "ram_available_bytes": 2538831872
+    },
+    {
+      "time": "2026-12-08T18:46:02.624616+08:00",
+      "gpu_used_MiB": 11114,
+      "gpu_free_MiB": 897,
+      "ram_available_bytes": 2300964864
+    },
+    {
+      "time": "2026-12-08T18:46:04.667626+08:00",
+      "gpu_used_MiB": 11167,
+      "gpu_free_MiB": 844,
+      "ram_available_bytes": 2100232192
+    },
+    {
+      "time": "2026-12-08T18:46:06.711395+08:00",
+      "gpu_used_MiB": 11177,
+      "gpu_free_MiB": 834,
+      "ram_available_bytes": 2144210944
+    },
+    {
+      "time": "2026-12-08T18:46:08.752852+08:00",
+      "gpu_used_MiB": 11171,
+      "gpu_free_MiB": 840,
+      "ram_available_bytes": 2111221760
+    },
+    {
+      "time": "2026-12-08T18:46:10.796309+08:00",
+      "gpu_used_MiB": 11108,
+      "gpu_free_MiB": 903,
+      "ram_available_bytes": 2111770624
+    },
+    {
+      "time": "2026-12-08T18:46:12.838936+08:00",
+      "gpu_used_MiB": 11199,
+      "gpu_free_MiB": 812,
+      "ram_available_bytes": 2021683200
+    },
+    {
+      "time": "2026-12-08T18:46:14.887333+08:00",
+      "gpu_used_MiB": 11193,
+      "gpu_free_MiB": 818,
+      "ram_available_bytes": 2063503360
+    },
+    {
+      "time": "2026-12-08T18:46:16.926677+08:00",
+      "gpu_used_MiB": 11213,
+      "gpu_free_MiB": 798,
+      "ram_available_bytes": 2103996416
+    },
+    {
+      "time": "2026-12-08T18:46:18.970350+08:00",
+      "gpu_used_MiB": 11195,
+      "gpu_free_MiB": 816,
+      "ram_available_bytes": 2181484544
+    },
+    {
+      "time": "2026-12-08T18:46:21.009718+08:00",
+      "gpu_used_MiB": 11202,
+      "gpu_free_MiB": 809,
+      "ram_available_bytes": 2143023104
+    },
+    {
+      "time": "2026-12-08T18:46:23.047930+08:00",
+      "gpu_used_MiB": 11186,
+      "gpu_free_MiB": 825,
+      "ram_available_bytes": 2160848896
+    },
+    {
+      "time": "2026-12-08T18:46:25.093378+08:00",
+      "gpu_used_MiB": 11209,
+      "gpu_free_MiB": 802,
+      "ram_available_bytes": 2148765696
+    },
+    {
+      "time": "2026-12-08T18:46:27.132208+08:00",
+      "gpu_used_MiB": 11211,
+      "gpu_free_MiB": 800,
+      "ram_available_bytes": 2215956480
+    },
+    {
+      "time": "2026-12-08T18:46:29.170147+08:00",
+      "gpu_used_MiB": 11210,
+      "gpu_free_MiB": 801,
+      "ram_available_bytes": 2220593152
+    },
+    {
+      "time": "2026-12-08T18:46:31.206884+08:00",
+      "gpu_used_MiB": 11138,
+      "gpu_free_MiB": 873,
+      "ram_available_bytes": 2117021696
+    },
+    {
+      "time": "2026-12-08T18:46:33.281761+08:00",
+      "gpu_used_MiB": 11211,
+      "gpu_free_MiB": 800,
+      "ram_available_bytes": 1965518848
+    },
+    {
+      "time": "2026-12-08T18:46:35.323497+08:00",
+      "gpu_used_MiB": 11196,
+      "gpu_free_MiB": 815,
+      "ram_available_bytes": 1992679424
+    },
+    {
+      "time": "2026-12-08T18:46:37.366540+08:00",
+      "gpu_used_MiB": 11143,
+      "gpu_free_MiB": 868,
+      "ram_available_bytes": 1984671744
+    },
+    {
+      "time": "2026-12-08T18:46:39.410475+08:00",
+      "gpu_used_MiB": 11203,
+      "gpu_free_MiB": 808,
+      "ram_available_bytes": 1987452928
+    },
+    {
+      "time": "2026-12-08T18:46:41.450645+08:00",
+      "gpu_used_MiB": 11202,
+      "gpu_free_MiB": 809,
+      "ram_available_bytes": 2009317376
+    },
+    {
+      "time": "2026-12-08T18:46:43.492442+08:00",
+      "gpu_used_MiB": 11203,
+      "gpu_free_MiB": 808,
+      "ram_available_bytes": 2129604608
+    },
+    {
+      "time": "2026-12-08T18:46:45.529241+08:00",
+      "gpu_used_MiB": 11213,
+      "gpu_free_MiB": 798,
+      "ram_available_bytes": 2123919360
+    },
+    {
+      "time": "2026-12-08T18:46:47.570581+08:00",
+      "gpu_used_MiB": 11197,
+      "gpu_free_MiB": 814,
+      "ram_available_bytes": 1937870848
+    },
+    {
+      "time": "2026-12-08T18:46:49.610593+08:00",
+      "gpu_used_MiB": 11213,
+      "gpu_free_MiB": 798,
+      "ram_available_bytes": 1955442688
+    },
+    {
+      "time": "2026-12-08T18:46:51.649617+08:00",
+      "gpu_used_MiB": 11147,
+      "gpu_free_MiB": 864,
+      "ram_available_bytes": 2018566144
+    },
+    {
+      "time": "2026-12-08T18:46:53.690637+08:00",
+      "gpu_used_MiB": 11199,
+      "gpu_free_MiB": 812,
+      "ram_available_bytes": 2002436096
+    },
+    {
+      "time": "2026-12-08T18:46:55.729768+08:00",
+      "gpu_used_MiB": 11138,
+      "gpu_free_MiB": 873,
+      "ram_available_bytes": 2000613376
+    },
+    {
+      "time": "2026-12-08T18:46:57.772427+08:00",
+      "gpu_used_MiB": 11212,
+      "gpu_free_MiB": 799,
+      "ram_available_bytes": 1919774720
+    },
+    {
+      "time": "2026-12-08T18:46:59.831742+08:00",
+      "gpu_used_MiB": 11200,
+      "gpu_free_MiB": 811,
+      "ram_available_bytes": 1862303744
+    }
+  ],
+  "median_generation_tokens_per_second": 17.555946955067014
+}

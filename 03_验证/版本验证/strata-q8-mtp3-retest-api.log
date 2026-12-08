@@ -1,0 +1,18 @@
+[18:59:19] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[18:59:19] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[18:59:20] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[18:59:20] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[18:59:21] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[18:59:24] GPU memory: 3107 MB for weights and state (KV 85 MB for 8192 tokens, prefill 629 MB), 4243 of 10496 experts on the GPU in 6940 MB
+[18:59:25] settings: ctx 8192, kv q8, chunk 2048 (flag), mtp 3 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+[18:59:28] warm-up: 512 tokens in 2.8 s
+[18:59:28] loaded Qwen4-35B-A3B-UD-IQ4_XS
+[18:59:28] request: POST /v1/chat/completions key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=105 tok stream=false tools=0
+[18:59:28] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[18:59:30] done: key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=105 tok (0 cached) -> 60 tok in 0.62 s, decode 97.0 tok/s, prefill 90.5 tok/s, expert hit rate 81.5%, MTP drafts accepted 44/48 (91.7%), finish=stop
+[18:59:30] request: POST /v1/chat/completions key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=233 tok stream=false tools=1
+[18:59:30] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[18:59:32] done: key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=233 tok (0 cached) -> 49 tok in 0.43 s, decode 113.2 tok/s, prefill 174.9 tok/s, expert hit rate 84.0%, MTP drafts accepted 38/39 (97.4%), finish=tool_calls
+[18:59:32] request: POST /v1/chat/completions key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=300 tok stream=false tools=1
+[18:59:32] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[18:59:32] done: key=open model=Qwen4-35B-A3B-UD-IQ4_XS prompt=300 tok (283 cached) -> 1 tok in 0.06 s, decode 17.2 tok/s, prefill 140.2 tok/s, expert hit rate 86.8%, MTP drafts accepted 3/3 (100.0%), finish=stop

@@ -1,0 +1,375 @@
+{
+    "agent":  "opencode",
+    "file":  "pelican.html",
+    "sha256":  "C1E5754569C641C04352E44FDBCC6E31B6FF74BFEAA26521D16C349052A6728D",
+    "characters":  6715,
+    "bytes":  6715,
+    "script_syntax":  [
+                          {
+                              "ok":  true,
+                              "diagnostics":  [
+
+                                              ]
+                          }
+                      ],
+    "console_errors":  [
+
+                       ],
+    "external":  [
+
+                 ],
+    "checks":  {
+                   "within_9500":  true,
+                   "no_horizontal_overflow":  true,
+                   "starts_animating":  true,
+                   "pauses_and_resumes":  true,
+                   "reverse_toggles_aria":  true,
+                   "reverse_updates_while_paused":  true,
+                   "switches_back_while_moving":  true
+               },
+    "initial":  {
+                    "first":  {
+                                  "external":  [
+
+                                               ],
+                                  "graphics":  true,
+                                  "hash":  697113136,
+                                  "pause":  {
+                                                "label":  null,
+                                                "pressed":  null,
+                                                "tag":  "BUTTON",
+                                                "text":  "Pause"
+                                            },
+                                  "reverse":  {
+                                                  "label":  null,
+                                                  "pressed":  "false",
+                                                  "tag":  "BUTTON",
+                                                  "text":  "Reverse"
+                                              },
+                                  "rider":  {
+                                                "cssScale":  "none",
+                                                "cssTransform":  "none",
+                                                "screenMatrix":  [
+                                                                     1,
+                                                                     0,
+                                                                     0,
+                                                                     1
+                                                                 ],
+                                                "tag":  "g",
+                                                "transform":  ""
+                                            },
+                                  "scroll":  390,
+                                  "viewport":  390
+                              },
+                    "second":  {
+                                   "external":  [
+
+                                                ],
+                                   "graphics":  true,
+                                   "hash":  -1972455192,
+                                   "pause":  {
+                                                 "label":  null,
+                                                 "pressed":  null,
+                                                 "tag":  "BUTTON",
+                                                 "text":  "Pause"
+                                             },
+                                   "reverse":  {
+                                                   "label":  null,
+                                                   "pressed":  "false",
+                                                   "tag":  "BUTTON",
+                                                   "text":  "Reverse"
+                                               },
+                                   "rider":  {
+                                                 "cssScale":  "none",
+                                                 "cssTransform":  "none",
+                                                 "screenMatrix":  [
+                                                                      1,
+                                                                      0,
+                                                                      0,
+                                                                      1
+                                                                  ],
+                                                 "tag":  "g",
+                                                 "transform":  ""
+                                             },
+                                   "scroll":  390,
+                                   "viewport":  390
+                               },
+                    "moves":  true
+                },
+    "paused":  {
+                   "first":  {
+                                 "external":  [
+
+                                              ],
+                                 "graphics":  true,
+                                 "hash":  1475368032,
+                                 "pause":  {
+                                               "label":  null,
+                                               "pressed":  null,
+                                               "tag":  "BUTTON",
+                                               "text":  "Resume"
+                                           },
+                                 "reverse":  {
+                                                 "label":  null,
+                                                 "pressed":  "false",
+                                                 "tag":  "BUTTON",
+                                                 "text":  "Reverse"
+                                             },
+                                 "rider":  {
+                                               "cssScale":  "none",
+                                               "cssTransform":  "none",
+                                               "screenMatrix":  [
+                                                                    1,
+                                                                    0,
+                                                                    0,
+                                                                    1
+                                                                ],
+                                               "tag":  "g",
+                                               "transform":  ""
+                                           },
+                                 "scroll":  390,
+                                 "viewport":  390
+                             },
+                   "second":  {
+                                  "external":  [
+
+                                               ],
+                                  "graphics":  true,
+                                  "hash":  1475368032,
+                                  "pause":  {
+                                                "label":  null,
+                                                "pressed":  null,
+                                                "tag":  "BUTTON",
+                                                "text":  "Resume"
+                                            },
+                                  "reverse":  {
+                                                  "label":  null,
+                                                  "pressed":  "false",
+                                                  "tag":  "BUTTON",
+                                                  "text":  "Reverse"
+                                              },
+                                  "rider":  {
+                                                "cssScale":  "none",
+                                                "cssTransform":  "none",
+                                                "screenMatrix":  [
+                                                                     1,
+                                                                     0,
+                                                                     0,
+                                                                     1
+                                                                 ],
+                                                "tag":  "g",
+                                                "transform":  ""
+                                            },
+                                  "scroll":  390,
+                                  "viewport":  390
+                              },
+                   "moves":  false
+               },
+    "reversed_while_paused":  {
+                                  "first":  {
+                                                "external":  [
+
+                                                             ],
+                                                "graphics":  true,
+                                                "hash":  -704128418,
+                                                "pause":  {
+                                                              "label":  null,
+                                                              "pressed":  null,
+                                                              "tag":  "BUTTON",
+                                                              "text":  "Resume"
+                                                          },
+                                                "reverse":  {
+                                                                "label":  null,
+                                                                "pressed":  "true",
+                                                                "tag":  "BUTTON",
+                                                                "text":  "Reverse"
+                                                            },
+                                                "rider":  {
+                                                              "cssScale":  "none",
+                                                              "cssTransform":  "matrix(-1, 0, 0, 1, 400, 0)",
+                                                              "screenMatrix":  [
+                                                                                   -1,
+                                                                                   0,
+                                                                                   0,
+                                                                                   1
+                                                                               ],
+                                                              "tag":  "g",
+                                                              "transform":  "translate(400 0) scale(-1 1)"
+                                                          },
+                                                "scroll":  390,
+                                                "viewport":  390
+                                            },
+                                  "second":  {
+                                                 "external":  [
+
+                                                              ],
+                                                 "graphics":  true,
+                                                 "hash":  -704128418,
+                                                 "pause":  {
+                                                               "label":  null,
+                                                               "pressed":  null,
+                                                               "tag":  "BUTTON",
+                                                               "text":  "Resume"
+                                                           },
+                                                 "reverse":  {
+                                                                 "label":  null,
+                                                                 "pressed":  "true",
+                                                                 "tag":  "BUTTON",
+                                                                 "text":  "Reverse"
+                                                             },
+                                                 "rider":  {
+                                                               "cssScale":  "none",
+                                                               "cssTransform":  "matrix(-1, 0, 0, 1, 400, 0)",
+                                                               "screenMatrix":  [
+                                                                                    -1,
+                                                                                    0,
+                                                                                    0,
+                                                                                    1
+                                                                                ],
+                                                               "tag":  "g",
+                                                               "transform":  "translate(400 0) scale(-1 1)"
+                                                           },
+                                                 "scroll":  390,
+                                                 "viewport":  390
+                                             },
+                                  "moves":  false
+                              },
+    "resumed_reversed":  {
+                             "first":  {
+                                           "external":  [
+
+                                                        ],
+                                           "graphics":  true,
+                                           "hash":  1603936084,
+                                           "pause":  {
+                                                         "label":  null,
+                                                         "pressed":  null,
+                                                         "tag":  "BUTTON",
+                                                         "text":  "Pause"
+                                                     },
+                                           "reverse":  {
+                                                           "label":  null,
+                                                           "pressed":  "true",
+                                                           "tag":  "BUTTON",
+                                                           "text":  "Reverse"
+                                                       },
+                                           "rider":  {
+                                                         "cssScale":  "none",
+                                                         "cssTransform":  "matrix(-1, 0, 0, 1, 400, 0)",
+                                                         "screenMatrix":  [
+                                                                              -1,
+                                                                              0,
+                                                                              0,
+                                                                              1
+                                                                          ],
+                                                         "tag":  "g",
+                                                         "transform":  "translate(400 0) scale(-1 1)"
+                                                     },
+                                           "scroll":  390,
+                                           "viewport":  390
+                                       },
+                             "second":  {
+                                            "external":  [
+
+                                                         ],
+                                            "graphics":  true,
+                                            "hash":  -1512034700,
+                                            "pause":  {
+                                                          "label":  null,
+                                                          "pressed":  null,
+                                                          "tag":  "BUTTON",
+                                                          "text":  "Pause"
+                                                      },
+                                            "reverse":  {
+                                                            "label":  null,
+                                                            "pressed":  "true",
+                                                            "tag":  "BUTTON",
+                                                            "text":  "Reverse"
+                                                        },
+                                            "rider":  {
+                                                          "cssScale":  "none",
+                                                          "cssTransform":  "matrix(-1, 0, 0, 1, 400, 0)",
+                                                          "screenMatrix":  [
+                                                                               -1,
+                                                                               0,
+                                                                               0,
+                                                                               1
+                                                                           ],
+                                                          "tag":  "g",
+                                                          "transform":  "translate(400 0) scale(-1 1)"
+                                                      },
+                                            "scroll":  390,
+                                            "viewport":  390
+                                        },
+                             "moves":  true
+                         },
+    "switched_back":  {
+                          "first":  {
+                                        "external":  [
+
+                                                     ],
+                                        "graphics":  true,
+                                        "hash":  245949577,
+                                        "pause":  {
+                                                      "label":  null,
+                                                      "pressed":  null,
+                                                      "tag":  "BUTTON",
+                                                      "text":  "Pause"
+                                                  },
+                                        "reverse":  {
+                                                        "label":  null,
+                                                        "pressed":  "false",
+                                                        "tag":  "BUTTON",
+                                                        "text":  "Reverse"
+                                                    },
+                                        "rider":  {
+                                                      "cssScale":  "none",
+                                                      "cssTransform":  "none",
+                                                      "screenMatrix":  [
+                                                                           1,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                      "tag":  "g",
+                                                      "transform":  ""
+                                                  },
+                                        "scroll":  390,
+                                        "viewport":  390
+                                    },
+                          "second":  {
+                                         "external":  [
+
+                                                      ],
+                                         "graphics":  true,
+                                         "hash":  -1741641549,
+                                         "pause":  {
+                                                       "label":  null,
+                                                       "pressed":  null,
+                                                       "tag":  "BUTTON",
+                                                       "text":  "Pause"
+                                                   },
+                                         "reverse":  {
+                                                         "label":  null,
+                                                         "pressed":  "false",
+                                                         "tag":  "BUTTON",
+                                                         "text":  "Reverse"
+                                                     },
+                                         "rider":  {
+                                                       "cssScale":  "none",
+                                                       "cssTransform":  "none",
+                                                       "screenMatrix":  [
+                                                                            1,
+                                                                            0,
+                                                                            0,
+                                                                            1
+                                                                        ],
+                                                       "tag":  "g",
+                                                       "transform":  ""
+                                                   },
+                                         "scroll":  390,
+                                         "viewport":  390
+                                     },
+                          "moves":  true
+                      }
+}

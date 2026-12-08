@@ -1,0 +1,33 @@
+{
+  "agent": "claude-code",
+  "file": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\max-effort\\claude-code\\pelican.html",
+  "sha256": "BB9A960F2B898281E9D1FD527E6BC920B51CFCF9B8F2FC15FD888951AE5DB7A9",
+  "url": "<local-file-url>",
+  "title": "Pelican Commute",
+  "width": 390,
+  "scroll_width": 390,
+  "graphics": 1,
+  "moves": true,
+  "changed": [
+    "cl",
+    "bg",
+    "rd",
+    "wr",
+    "wf",
+    "cr",
+    "l1",
+    "l2"
+  ],
+  "paused": true,
+  "resumes": true,
+  "controls": [
+    "Pause",
+    "Resume",
+    "Pause"
+  ],
+  "external": [],
+  "console": {
+    "entries": [],
+    "truncated": false
+  }
+}

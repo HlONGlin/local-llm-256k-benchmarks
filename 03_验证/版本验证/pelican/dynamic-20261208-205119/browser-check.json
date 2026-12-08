@@ -1,0 +1,73 @@
+{
+  "browser": "Orca embedded browser",
+  "frame_checks": {
+    "before": {
+      "button": "⏸ Pause",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 2324234031,
+      "scenery": 1767059640,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 3373061929
+    },
+    "playing": {
+      "button": "⏸ Pause",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 3551569294,
+      "scenery": 1422736795,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 2691092384
+    },
+    "paused1": {
+      "button": "▶ Resume",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 393243301,
+      "scenery": 2187262987,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 911795326
+    },
+    "paused2": {
+      "button": "▶ Resume",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 393243301,
+      "scenery": 2187262987,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 911795326
+    },
+    "resumed1": {
+      "button": "⏸ Pause",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 393243301,
+      "scenery": 2187262987,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 911795326
+    },
+    "resumed2": {
+      "button": "⏸ Pause",
+      "canvasHeight": 260,
+      "canvasWidth": 390,
+      "pageWidth": 390,
+      "rider": 2551952534,
+      "scenery": 2180079459,
+      "title": "Pelican Riding a Bicycle",
+      "viewportWidth": 390,
+      "wheel": 1896228995
+    }
+  },
+  "console_errors": [],
+  "preview": "qwen4-pelican-dynamic-20261208-205119.html"
+}

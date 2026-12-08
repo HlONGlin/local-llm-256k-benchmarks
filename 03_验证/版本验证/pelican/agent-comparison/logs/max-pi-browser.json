@@ -1,0 +1,30 @@
+{
+  "agent": "pi",
+  "file": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\max-effort\\pi\\pelican.html",
+  "sha256": "30A42879193CA675E0B1802018EC7A33F0A86649985F1710030A006A891C8804",
+  "url": "<local-file-url>",
+  "title": "Pelican on a Bicycle",
+  "width": 390,
+  "scroll_width": 390,
+  "graphics": 1,
+  "moves": true,
+  "changed": [
+    "scenery",
+    "pedF",
+    "spkR",
+    "spkF",
+    "pedN"
+  ],
+  "paused": true,
+  "resumes": true,
+  "controls": [
+    "Pause animation",
+    "Resume animation",
+    "Pause animation"
+  ],
+  "external": [],
+  "console": {
+    "entries": [],
+    "truncated": false
+  }
+}

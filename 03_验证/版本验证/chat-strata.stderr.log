@@ -1,0 +1,36 @@
+[19:06:34] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[19:06:34] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[19:06:35] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[19:06:35] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[19:06:36] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[19:06:39] GPU memory: 3126 MB for weights and state (KV 160 MB for 8192 tokens, prefill 629 MB), 4233 of 10496 experts on the GPU in 6924 MB
+[19:06:40] settings: ctx 8192, kv f16, chunk 2048 (flag), mtp 2 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+[19:06:43] warm-up: 512 tokens in 3.0 s
+[19:06:43] loaded qwen4-local
+[19:06:45] request: POST /v1/chat/completions key=open model=qwen4-local prompt=4104 tok stream=true tools=0
+[19:06:45] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:06:48] prefill: 14.7 tok/s, 31 tok
+[19:06:50] prefill: 504.9 tok/s, 2079 tok
+[19:06:52] decode: 92.2 tok/s, 185 tok
+[19:06:54] decode: 117.5 tok/s, 421 tok
+[19:06:55] done: key=open model=qwen4-local prompt=4104 tok (0 cached) -> 512 tok in 4.87 s, decode 105.0 tok/s, prefill 978.4 tok/s, expert hit rate 89.9%, MTP drafts accepted 303/343 (88.3%), finish=length
+[19:06:55] request: POST /v1/chat/completions key=open model=qwen4-local prompt=4104 tok stream=true tools=0
+[19:06:55] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:06:56] prefill: 28.1 tok/s, 31 tok
+[19:06:58] decode: 8.5 tok/s, 17 tok
+[19:07:00] decode: 96.1 tok/s, 210 tok
+[19:07:02] decode: 135.8 tok/s, 483 tok
+[19:07:02] done: key=open model=qwen4-local prompt=4104 tok (0 cached) -> 512 tok in 4.46 s, decode 114.9 tok/s, prefill 1402.6 tok/s, expert hit rate 90.2%, MTP drafts accepted 305/338 (90.2%), finish=length
+[19:07:02] request: POST /v1/chat/completions key=open model=qwen4-local prompt=4104 tok stream=true tools=0
+[19:07:02] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:07:04] prefill: 1150.4 tok/s, 2079 tok
+[19:07:06] decode: 56.3 tok/s, 113 tok
+[19:07:08] decode: 99.1 tok/s, 312 tok
+[19:07:10] done: key=open model=qwen4-local prompt=4104 tok (0 cached) -> 512 tok in 4.84 s, decode 105.8 tok/s, prefill 1492.4 tok/s, expert hit rate 90.9%, MTP drafts accepted 291/344 (84.6%), finish=length
+[19:07:10] request: POST /v1/chat/completions key=open model=qwen4-local prompt=4104 tok stream=true tools=0
+[19:07:10] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:07:10] prefill: 102.7 tok/s, 31 tok
+[19:07:12] prefill: 900.5 tok/s, 2079 tok
+[19:07:14] decode: 100.5 tok/s, 202 tok
+[19:07:16] decode: 117.5 tok/s, 438 tok
+[19:07:17] done: key=open model=qwen4-local prompt=4104 tok (0 cached) -> 512 tok in 4.28 s, decode 119.6 tok/s, prefill 1500.4 tok/s, expert hit rate 90.9%, MTP drafts accepted 315/346 (91.0%), finish=length

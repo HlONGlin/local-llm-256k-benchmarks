@@ -1,0 +1,11 @@
+{
+    "version":  "1.19.6",
+    "pure":  true,
+    "plugins":  [
+
+                ],
+    "compaction":  {
+                       "auto":  true
+                   },
+    "model":  "strata/qwen4-local"
+}

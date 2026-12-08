@@ -1,0 +1,6 @@
+claude.cmd : [claude-code:unrecognized_model] {"model":"qwen4-local","query_source":"sdk"}
+At <project>\03_验证\版本验证\pelican\agent-comparison\Run-PelicanAgent.ps1:110 char:13
++             claude.cmd --bare --settings $settings --strict-mcp-confi ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([claude-code:un..._source":"sdk"}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError

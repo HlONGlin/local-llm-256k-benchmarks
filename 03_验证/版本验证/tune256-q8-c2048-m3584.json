@@ -1,0 +1,161 @@
+{
+  "started_at": "2026-12-08T19:33:06.358916+08:00",
+  "model": {
+    "created": 1796729584,
+    "id": "qwen4-local",
+    "meta": {
+      "n_ctx": 262144,
+      "n_ctx_train": 1048576,
+      "reasoning_effort": [
+        "off",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    "object": "model",
+    "owned_by": "strata"
+  },
+  "target_content_tokens": 32768,
+  "content_tokens": 32739,
+  "ledger_rows": 710,
+  "reply_limit": 128,
+  "record_depth_percent": {
+    "ORCHID": 1,
+    "LANTERN": 50,
+    "GLACIER": 99
+  },
+  "expected": {
+    "ORCHID": "KM7Q-2849",
+    "LANTERN": "TF3V-6915",
+    "GLACIER": "BX8N-4372"
+  },
+  "resources": [
+    {
+      "time": "2026-12-08T19:33:06.413436+08:00",
+      "gpu_used_MiB": 9304,
+      "gpu_free_MiB": 2707,
+      "ram_available_bytes": 12109418496
+    },
+    {
+      "time": "2026-12-08T19:33:08.453696+08:00",
+      "gpu_used_MiB": 9367,
+      "gpu_free_MiB": 2644,
+      "ram_available_bytes": 8910450688
+    },
+    {
+      "time": "2026-12-08T19:33:10.498378+08:00",
+      "gpu_used_MiB": 9334,
+      "gpu_free_MiB": 2677,
+      "ram_available_bytes": 6872805376
+    },
+    {
+      "time": "2026-12-08T19:33:12.542617+08:00",
+      "gpu_used_MiB": 9369,
+      "gpu_free_MiB": 2642,
+      "ram_available_bytes": 6686212096
+    },
+    {
+      "time": "2026-12-08T19:33:14.594120+08:00",
+      "gpu_used_MiB": 9360,
+      "gpu_free_MiB": 2651,
+      "ram_available_bytes": 6677831680
+    },
+    {
+      "time": "2026-12-08T19:33:16.637350+08:00",
+      "gpu_used_MiB": 9296,
+      "gpu_free_MiB": 2715,
+      "ram_available_bytes": 6616526848
+    },
+    {
+      "time": "2026-12-08T19:33:18.685565+08:00",
+      "gpu_used_MiB": 9315,
+      "gpu_free_MiB": 2696,
+      "ram_available_bytes": 6699716608
+    },
+    {
+      "time": "2026-12-08T19:33:20.727859+08:00",
+      "gpu_used_MiB": 9291,
+      "gpu_free_MiB": 2720,
+      "ram_available_bytes": 6704201728
+    },
+    {
+      "time": "2026-12-08T19:33:22.771024+08:00",
+      "gpu_used_MiB": 9285,
+      "gpu_free_MiB": 2726,
+      "ram_available_bytes": 6691213312
+    },
+    {
+      "time": "2026-12-08T19:33:24.810287+08:00",
+      "gpu_used_MiB": 9285,
+      "gpu_free_MiB": 2726,
+      "ram_available_bytes": 6597709824
+    },
+    {
+      "time": "2026-12-08T19:33:26.858102+08:00",
+      "gpu_used_MiB": 9280,
+      "gpu_free_MiB": 2731,
+      "ram_available_bytes": 6662496256
+    },
+    {
+      "time": "2026-12-08T19:33:28.896826+08:00",
+      "gpu_used_MiB": 9305,
+      "gpu_free_MiB": 2706,
+      "ram_available_bytes": 6593306624
+    },
+    {
+      "time": "2026-12-08T19:33:30.936114+08:00",
+      "gpu_used_MiB": 9305,
+      "gpu_free_MiB": 2706,
+      "ram_available_bytes": 6599372800
+    },
+    {
+      "time": "2026-12-08T19:33:32.977214+08:00",
+      "gpu_used_MiB": 9306,
+      "gpu_free_MiB": 2705,
+      "ram_available_bytes": 6547623936
+    },
+    {
+      "time": "2026-12-08T19:33:35.015677+08:00",
+      "gpu_used_MiB": 9315,
+      "gpu_free_MiB": 2696,
+      "ram_available_bytes": 6569287680
+    },
+    {
+      "time": "2026-12-08T19:33:37.055954+08:00",
+      "gpu_used_MiB": 9353,
+      "gpu_free_MiB": 2658,
+      "ram_available_bytes": 6435340288
+    }
+  ],
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 32762,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 32800
+  },
+  "timings": {
+    "cache_n": 0,
+    "predicted_ms": 773.1510999999999,
+    "predicted_n": 38,
+    "predicted_per_second": 49.149512947727814,
+    "predicted_per_token_ms": 20.346081578947366,
+    "prompt_ms": 31754.8072,
+    "prompt_n": 32762,
+    "prompt_per_second": 1031.7178055485092,
+    "prompt_per_token_ms": 0.9692572858799828
+  },
+  "first_output_s": 31.79440120000072,
+  "finish_reason": "stop",
+  "wall_s": 32.5689538000006,
+  "response": "ORCHID: KM7Q-2849\nLANTERN: TF3V-6915\nGLACIER: BX8N-4372",
+  "recall": {
+    "ORCHID": true,
+    "LANTERN": true,
+    "GLACIER": true
+  },
+  "window_fraction": 0.12497711181640625,
+  "cached_prompt_tokens": 0
+}

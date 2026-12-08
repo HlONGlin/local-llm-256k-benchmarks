@@ -1,0 +1,143 @@
+{
+  "started_at": "2026-12-08T19:34:51.763429+08:00",
+  "model": {
+    "created": 1796729690,
+    "id": "qwen4-local",
+    "meta": {
+      "n_ctx": 262144,
+      "n_ctx_train": 1048576,
+      "reasoning_effort": [
+        "off",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    "object": "model",
+    "owned_by": "strata"
+  },
+  "target_content_tokens": 32768,
+  "content_tokens": 32739,
+  "ledger_rows": 710,
+  "reply_limit": 128,
+  "record_depth_percent": {
+    "ORCHID": 1,
+    "LANTERN": 50,
+    "GLACIER": 99
+  },
+  "expected": {
+    "ORCHID": "KM7Q-2849",
+    "LANTERN": "TF3V-6915",
+    "GLACIER": "BX8N-4372"
+  },
+  "resources": [
+    {
+      "time": "2026-12-08T19:34:51.811350+08:00",
+      "gpu_used_MiB": 9198,
+      "gpu_free_MiB": 2813,
+      "ram_available_bytes": 11456610304
+    },
+    {
+      "time": "2026-12-08T19:34:53.854164+08:00",
+      "gpu_used_MiB": 9353,
+      "gpu_free_MiB": 2658,
+      "ram_available_bytes": 8454123520
+    },
+    {
+      "time": "2026-12-08T19:34:55.894151+08:00",
+      "gpu_used_MiB": 9353,
+      "gpu_free_MiB": 2658,
+      "ram_available_bytes": 5974736896
+    },
+    {
+      "time": "2026-12-08T19:34:57.939712+08:00",
+      "gpu_used_MiB": 9359,
+      "gpu_free_MiB": 2652,
+      "ram_available_bytes": 5741662208
+    },
+    {
+      "time": "2026-12-08T19:34:59.980217+08:00",
+      "gpu_used_MiB": 9361,
+      "gpu_free_MiB": 2650,
+      "ram_available_bytes": 5640224768
+    },
+    {
+      "time": "2026-12-08T19:35:02.025069+08:00",
+      "gpu_used_MiB": 9349,
+      "gpu_free_MiB": 2662,
+      "ram_available_bytes": 5438590976
+    },
+    {
+      "time": "2026-12-08T19:35:04.066545+08:00",
+      "gpu_used_MiB": 9343,
+      "gpu_free_MiB": 2668,
+      "ram_available_bytes": 5499912192
+    },
+    {
+      "time": "2026-12-08T19:35:06.107722+08:00",
+      "gpu_used_MiB": 9343,
+      "gpu_free_MiB": 2668,
+      "ram_available_bytes": 5423280128
+    },
+    {
+      "time": "2026-12-08T19:35:08.146861+08:00",
+      "gpu_used_MiB": 9335,
+      "gpu_free_MiB": 2676,
+      "ram_available_bytes": 5417160704
+    },
+    {
+      "time": "2026-12-08T19:35:10.187787+08:00",
+      "gpu_used_MiB": 9335,
+      "gpu_free_MiB": 2676,
+      "ram_available_bytes": 5440094208
+    },
+    {
+      "time": "2026-12-08T19:35:12.227246+08:00",
+      "gpu_used_MiB": 9335,
+      "gpu_free_MiB": 2676,
+      "ram_available_bytes": 5439008768
+    },
+    {
+      "time": "2026-12-08T19:35:14.265878+08:00",
+      "gpu_used_MiB": 9335,
+      "gpu_free_MiB": 2676,
+      "ram_available_bytes": 5386551296
+    },
+    {
+      "time": "2026-12-08T19:35:16.306539+08:00",
+      "gpu_used_MiB": 8421,
+      "gpu_free_MiB": 3590,
+      "ram_available_bytes": 5730516992
+    }
+  ],
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 32762,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 32800
+  },
+  "timings": {
+    "cache_n": 0,
+    "predicted_ms": 725.1800000000001,
+    "predicted_n": 38,
+    "predicted_per_second": 52.40078325381284,
+    "predicted_per_token_ms": 19.083684210526318,
+    "prompt_ms": 24106.9883,
+    "prompt_n": 32762,
+    "prompt_per_second": 1359.0250093579712,
+    "prompt_per_token_ms": 0.7358216317685123
+  },
+  "first_output_s": 24.152582900002017,
+  "finish_reason": "stop",
+  "wall_s": 24.87912460000007,
+  "response": "ORCHID: KM7Q-2849\nLANTERN: TF3V-6915\nGLACIER: BX8N-4372",
+  "recall": {
+    "ORCHID": true,
+    "LANTERN": true,
+    "GLACIER": true
+  },
+  "window_fraction": 0.12497711181640625,
+  "cached_prompt_tokens": 0
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pelican on a Bicycle</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(#87CEEB 0%,#E0F6FF 60%,#90EE90 100%);overflow-x:hidden;font-family:Arial,sans-serif}
+.scene{position:relative;width:100%;max-width:390px;height:500px;margin:0 auto;overflow:hidden}
+.sun{position:absolute;top:30px;right:40px;width:60px;height:60px;background:radial-gradient(circle,#FFD700,#FFA500);border-radius:50%;box-shadow:0 0 30px #FFD700}
+.cloud{position:absolute;background:#fff;border-radius:50px;opacity:.8}
+.cloud::before,.cloud::after{content:'';position:absolute;background:#fff;border-radius:50%}
+.cloud1{width:80px;height:30px;top:60px;left:-80px;animation:drift 25s linear infinite}
+.cloud1::before{width:40px;height:40px;top:-20px;left:10px}
+.cloud1::after{width:50px;height:35px;top:-15px;left:35px}
+.cloud2{width:60px;height:25px;top:100px;left:-60px;animation:drift 35s linear infinite 5s}
+.cloud2::before{width:30px;height:30px;top:-15px;left:8px}
+.cloud2::after{width:40px;height:28px;top:-12px;left:25px}
+@keyframes drift{to{transform:translateX(500px)}}
+.ground{position:absolute;bottom:0;width:100%;height:80px;background:linear-gradient(#90EE90,#228B22)}
+.road{position:absolute;bottom:0;width:100%;height:50px;background:#555}
+.road::before{content:'';position:absolute;top:24px;width:100%;height:3px;background:repeating-linear-gradient(90deg,#fff 0,#fff 30px,transparent 30px,transparent 60px);animation:roadmove 1s linear infinite}
+@keyframes roadmove{to{transform:translateX(-60px)}}
+.bicycle{position:absolute;bottom:50px;left:50%;transform:translateX(-50%)}
+.wheel{position:absolute;width:70px;height:70px;border:4px solid #333;border-radius:50%;background:#666}
+.wheel::before{content:'';position:absolute;top:50%;left:50%;width:12px;height:12px;background:#333;border-radius:50%;transform:translate(-50%,-50%)}
+.spoke{position:absolute;width:2px;height:32px;background:#333;top:50%;left:50%;transform-origin:0 0}
+.front-wheel{bottom:0;left:60px;animation:spin 1s linear infinite}
+.back-wheel{bottom:0;left:-20px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frame{position:absolute;bottom:35px;left:20px;width:80px;height:4px;background:#333;transform:rotate(-15deg)}
+.fork{position:absolute;bottom:35px;left:95px;width:4px;height:35px;background:#333}
+.handlebar{position:absolute;bottom:65px;left:90px;width:25px;height:4px;background:#333;border-radius:2px}
+.seat{position:absolute;bottom:55px;left:15px;width:20px;height:8px;background:#8B4513;border-radius:3px}
+.pedal-crank{position:absolute;bottom:25px;left:45px;width:30px;height:30px}
+.crank-arm{position:absolute;width:4px;height:25px;background:#333;top:0;left:13px;transform-origin:50% 0;animation:crank 1s linear infinite}
+.pedal{position:absolute;width:15px;height:8px;background:#333;border-radius:2px;bottom:-4px;left:-5px}
+@keyframes crank{to{transform:rotate(360deg)}}
+.pelican{position:absolute;bottom:60px;left:35px}
+.body{width:50px;height:40px;background:#F5F5DC;border-radius:50% 50% 40% 40%;position:relative}
+.wing{position:absolute;width:35px;height:25px;background:#E8E8D0;border-radius:50% 50% 30% 30%;top:8px;left:10px;transform:rotate(-20deg)}
+.head{position:absolute;width:25px;height:25px;background:#F5F5DC;border-radius:50%;top:-18px;left:12px}
+.beak{position:absolute;width:45px;height:8px;background:linear-gradient(90deg,#FFA500,#FF8C00);top:-8px;left:32px;border-radius:0 20px 20px 0;clip-path:polygon(0 0,100% 30%,100% 70%,0 100%)}
+.pouch{position:absolute;width:35px;height:15px;background:#FFB6C1;top:-2px;left:35px;border-radius:0 0 15px 15px;opacity:.7}
+.eye{position:absolute;width:6px;height:6px;background:#000;border-radius:50%;top:-12px;left:22px}
+.leg{position:absolute;width:4px;height:35px;background:#FFA500;top:35px;transform-origin:50% 0}
+.leg-left{left:15px;animation:pedal-left 1s linear infinite}
+.leg-right{left:25px;animation:pedal-right 1s linear infinite}
+@keyframes pedal-left{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(30deg)}}
+@keyframes pedal-right{0%,100%{transform:rotate(30deg)}50%{transform:rotate(-30deg)}}
+.foot{position:absolute;width:12px;height:6px;background:#FFA500;bottom:-3px;left:-4px;border-radius:3px}
+.controls{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:10}
+.btn{background:#333;color:#fff;border:none;padding:12px 24px;font-size:16px;border-radius:25px;cursor:pointer;box-shadow:0 4px 8px rgba(0,0,0,.3);transition:all .3s}
+.btn:hover{background:#555;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<div class="scene" id="scene">
+<div class="sun"></div>
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="ground"></div>
+<div class="road"></div>
+<div class="bicycle">
+<div class="wheel back-wheel">
+<div class="spoke" style="transform:rotate(0deg)"></div>
+<div class="spoke" style="transform:rotate(45deg)"></div>
+<div class="spoke" style="transform:rotate(90deg)"></div>
+<div class="spoke" style="transform:rotate(135deg)"></div>
+</div>
+<div class="wheel front-wheel">
+<div class="spoke" style="transform:rotate(0deg)"></div>
+<div class="spoke" style="transform:rotate(45deg)"></div>
+<div class="spoke" style="transform:rotate(90deg)"></div>
+<div class="spoke" style="transform:rotate(135deg)"></div>
+</div>
+<div class="frame"></div>
+<div class="fork"></div>
+<div class="handlebar"></div>
+<div class="seat"></div>
+<div class="pedal-crank">
+<div class="crank-arm">
+<div class="pedal"></div>
+</div>
+</div>
+<div class="pelican">
+<div class="body"></div>
+<div class="wing"></div>
+<div class="head"></div>
+<div class="beak"></div>
+<div class="pouch"></div>
+<div class="eye"></div>
+<div class="leg leg-left"><div class="foot"></div></div>
+<div class="leg leg-right"><div class="foot"></div></div>
+</div>
+</div>
+<div class="controls">
+<button class="btn" id="toggleBtn" aria-label="Pause animation">Pause</button>
+</div>
+</div>
+<script>
+const scene=document.getElementById('scene');
+const btn=document.getElementById('toggleBtn');
+let paused=false;
+btn.addEventListener('click',()=>{
+paused=!paused;
+if(paused){
+scene.classList.add('paused');
+btn.textContent='Resume';
+btn.setAttribute('aria-label','Resume animation');
+}else{
+scene.classList.remove('paused');
+btn.textContent='Pause';
+btn.setAttribute('aria-label','Pause animation');
+}
+});
+</script>
+</body>
+</html>

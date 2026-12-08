@@ -1,0 +1,28 @@
+[19:32:57] listening on http://127.0.0.1:8080/ (models folder: <user-home>\AppData\Local\rusting_strata\models)
+[19:32:57] loading <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+[19:32:58] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[19:32:58] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[19:32:59] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[19:32:59] GPU memory: 6346 MB for weights and state (KV 2720 MB for 262144 tokens, prefill 629 MB), 697 of 10496 experts on the GPU in 1140 MB
+[19:32:59] settings: ctx 262144, kv q8, chunk 2048 (flag), mtp 3 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+[19:33:03] warm-up: 512 tokens in 4.0 s
+[19:33:03] loaded qwen4-local
+[19:33:06] request: POST /v1/chat/completions key=open model=qwen4-local prompt=32762 tok stream=true tools=0
+[19:33:06] sampling: temp=0 top_k=0 top_p=1 min_p=0 presence=0 frequency=0 repeat=1/64 dry=0/1.75/2
+[19:33:08] prefill: 6.2 tok/s, 13 tok
+[19:33:10] prefill: 500.0 tok/s, 2061 tok
+[19:33:12] prefill: 670.1 tok/s, 4109 tok
+[19:33:14] prefill: 756.1 tok/s, 6157 tok
+[19:33:16] prefill: 1009.9 tok/s, 10253 tok
+[19:33:18] prefill: 1011.6 tok/s, 12301 tok
+[19:33:20] prefill: 1012.8 tok/s, 14349 tok
+[19:33:22] prefill: 1013.8 tok/s, 16397 tok
+[19:33:24] prefill: 1014.4 tok/s, 18445 tok
+[19:33:26] prefill: 1015.0 tok/s, 20493 tok
+[19:33:28] prefill: 1015.4 tok/s, 22541 tok
+[19:33:30] prefill: 1015.8 tok/s, 24589 tok
+[19:33:32] prefill: 1016.1 tok/s, 26637 tok
+[19:33:34] prefill: 1016.4 tok/s, 28685 tok
+[19:33:36] prefill: 1016.6 tok/s, 30733 tok
+[19:33:38] decode: 10.4 tok/s, 21 tok
+[19:33:38] done: key=open model=qwen4-local prompt=32762 tok (0 cached) -> 38 tok in 0.77 s, decode 49.1 tok/s, prefill 1031.7 tok/s, expert hit rate 6.3%, MTP drafts accepted 30/33 (90.9%), finish=stop

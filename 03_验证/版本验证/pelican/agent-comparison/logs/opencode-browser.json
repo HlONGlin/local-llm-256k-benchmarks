@@ -1,0 +1,29 @@
+{
+  "agent": "opencode",
+  "title": "Pelican on a Bicycle",
+  "width": 390,
+  "scroll_width": 390,
+  "graphics": 0,
+  "moves": true,
+  "changed": [
+    "cloud cloud1",
+    "road",
+    "wheel back-wheel",
+    "wheel front-wheel",
+    "crank-arm",
+    "leg leg-left",
+    "leg leg-right"
+  ],
+  "paused": true,
+  "resumes": true,
+  "controls": [
+    "Pause",
+    "Resume",
+    "Pause"
+  ],
+  "external": [],
+  "console": {
+    "entries": [],
+    "truncated": false
+  }
+}

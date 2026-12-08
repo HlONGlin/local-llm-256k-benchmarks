@@ -1,0 +1,8 @@
+{
+  "agent": "claude-code",
+  "model": "qwen4-local",
+  "seconds": 111.72,
+  "exit_code": 0,
+  "output_directory": "<project>\\03_验证\\版本验证\\pelican\\agent-comparison\\claude-code",
+  "html_exists": true
+}

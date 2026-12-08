@@ -1,0 +1,62 @@
+{
+  "started_at": "2026-12-08T20:51:19.194025+08:00",
+  "model": {
+    "created": 1796734279,
+    "id": "qwen4-local",
+    "meta": {
+      "n_ctx": 262144,
+      "n_ctx_train": 1048576,
+      "reasoning_effort": [
+        "off",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    "object": "model",
+    "owned_by": "strata"
+  },
+  "request": {
+    "model": "qwen4-local",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Create a self-contained animated HTML page of a pelican riding a bicycle. Draw a recognizable pelican with a long bill and throat pouch, seated on a bicycle with two spoked wheels. Animate the wheels, the pedaling legs and the passing scenery to convey motion. Add one visible button to pause and resume all motion. Use inline SVG or canvas, CSS and JavaScript with no external dependencies. Make it fit a narrow chat embed without horizontal scrolling. Return only the complete HTML document."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "reasoning_effort": "none",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 6500,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "first_output_s": 1.6193601999984821,
+  "finish_reason": "length",
+  "usage": {
+    "completion_tokens": 6500,
+    "prompt_tokens": 121,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 6621
+  },
+  "timings": {
+    "cache_n": 0,
+    "predicted_ms": 88610.5319,
+    "predicted_n": 6500,
+    "predicted_per_second": 73.3547114617873,
+    "predicted_per_token_ms": 13.632389523076924,
+    "prompt_ms": 1605.6785,
+    "prompt_n": 121,
+    "prompt_per_second": 75.3575513404458,
+    "prompt_per_token_ms": 13.270070247933884
+  },
+  "wall_s": 90.23131110000031,
+  "complete_html": false
+}

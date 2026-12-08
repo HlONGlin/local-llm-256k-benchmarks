@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pelican Ride</title><style>
+html,body{margin:0;height:100%;overflow-x:hidden;background:#bfe9ff;font-family:system-ui,sans-serif}
+#wrap{max-width:390px;margin:0 auto}
+svg{display:block;width:100%;height:auto}
+#ctl{display:block;margin:8px auto;padding:8px 22px;font-size:16px;border:0;border-radius:20px;background:#1565c0;color:#fff;cursor:pointer}
+#ctl:focus-visible{outline:3px solid #ff9800}
+</style></head><body><div id="wrap">
+<svg viewBox="0 0 390 300" role="img" aria-label="A long-billed pelican riding a bicycle">
+<defs>
+<g id="wheel"><circle r="34" fill="none" stroke="#333" stroke-width="5"/><circle r="30" fill="none" stroke="#999" stroke-width="1.5"/><g stroke="#666" stroke-width="2"><line x1="-30" y1="0" x2="30" y2="0"/><line x1="0" y1="-30" x2="0" y2="30"/><line x1="-21" y1="-21" x2="21" y2="21"/><line x1="-21" y1="21" x2="21" y2="-21"/></g><circle r="4" fill="#333"/></g>
+<g id="tree"><rect x="-3" y="0" width="6" height="26" fill="#7a4a1f"/><circle cy="-8" r="16" fill="#2e8b3d"/><circle cx="-10" r="11" fill="#37a04a"/><circle cx="10" r="11" fill="#37a04a"/></g>
+<g id="cloud"><ellipse rx="26" ry="10" fill="#fff" opacity=".9"/><ellipse cx="18" cy="-6" rx="16" ry="8" fill="#fff" opacity=".9"/></g>
+</defs>
+<rect width="390" height="300" fill="#bfe9ff"/><circle cx="330" cy="45" r="24" fill="#ffd54f"/>
+<g id="clouds"><use href="#cloud" x="60" y="50"/><use href="#cloud" x="230" y="80"/><use href="#cloud" x="450" y="50"/></g>
+<g id="scenery"><use href="#tree" x="40" y="210"/><use href="#tree" x="180" y="215"/><use href="#tree" x="320" y="208"/><use href="#tree" x="430" y="210"/><use href="#tree" x="570" y="215"/></g>
+<rect y="238" width="390" height="62" fill="#8bc34a"/><rect y="252" width="390" height="48" fill="#616161"/><g id="dash" stroke="#eee" stroke-width="4" stroke-dasharray="22 18"><line x1="0" y1="276" x2="420" y2="276"/></g>
+<g id="bike">
+<g transform="translate(120,225)"><g id="rw"><use href="#wheel"/></g></g>
+<g transform="translate(265,225)"><g id="fw"><use href="#wheel"/></g></g>
+<g stroke="#d32f2f" stroke-width="5" fill="none" stroke-linecap="round"><path d="M120 225 L175 160 L245 160 L265 225"/><path d="M175 160 L150 225 L245 160"/><path d="M245 160 L250 140 L268 138"/></g>
+<path d="M143 152 h22" stroke="#333" stroke-width="6" stroke-linecap="round"/>
+<g id="crank" transform="translate(150,225)"><line id="carm" x1="0" y1="0" x2="16" y2="0" stroke="#333" stroke-width="4"/><rect id="ped" x="12" y="-3" width="10" height="6" fill="#222"/></g>
+<g id="legs" stroke="#f9a825" stroke-width="6" fill="none" stroke-linecap="round"><path id="leg1" d="M160 190 L166 225 L166 225"/><path id="leg2" d="M160 190 L166 225 L166 225"/></g>
+<g id="pel"><ellipse cx="185" cy="140" rx="42" ry="26" fill="#fafafa"/><path d="M150 132 q-18 -6 -24 6 q14 4 24 2z" fill="#e0e0e0"/><path d="M205 128 q22 -18 30 -2 q-14 12 -30 10z" fill="#eee"/>
+<path d="M212 132 q14 -22 26 -26" stroke="#fafafa" stroke-width="12" fill="none" stroke-linecap="round"/>
+<circle cx="243" cy="102" r="13" fill="#fafafa"/><circle cx="247" cy="99" r="2.5" fill="#222"/>
+<path d="M252 100 L305 112 L252 110 Z" fill="#f9a825"/><path d="M252 108 L296 114 L252 114 Z" fill="#ef6c00"/>
+<path d="M252 110 q10 10 26 6" stroke="#ef6c00" stroke-width="3" fill="none"/></g>
+</g></svg>
+<button id="ctl" aria-pressed="false">Pause</button></div>
+<script>
+const $=id=>document.getElementById(id);let t=0,run=true,last=0;
+function frame(ts){if(!last)last=ts;const dt=ts-last;last=ts;if(run){t+=dt;draw()}requestAnimationFrame(frame)}
+function draw(){const a=t/90;
+$('rw').setAttribute('transform','rotate('+a*57.3+')');$('fw').setAttribute('transform','rotate('+a*57.3+')');
+const cx=150+16*Math.cos(a),cy=225+16*Math.sin(a);
+$('carm').setAttribute('x2',16*Math.cos(a));$('carm').setAttribute('y2',16*Math.sin(a));
+$('ped').setAttribute('x',16*Math.cos(a)-5);$('ped').setAttribute('y',16*Math.sin(a)-3);
+const kx=158+6*Math.cos(a+1),ky=205+8*Math.sin(a+1);
+$('leg1').setAttribute('d','M160 188 Q'+kx+' '+ky+' '+cx+' '+cy);
+$('leg2').setAttribute('d','M160 188 Q'+(158-6*Math.cos(a+1))+' '+(205-8*Math.sin(a+1))+' '+(150-16*Math.cos(a))+' '+(225-16*Math.sin(a)));
+$('scenery').setAttribute('transform','translate('+(-(t/12)%150)+',0)');
+$('clouds').setAttribute('transform','translate('+(-(t/60)%200)+',0)');
+$('dash').setAttribute('transform','translate('+(-(t/4)%40)+',0)');
+$('bike').setAttribute('transform','translate(0,'+(1.5*Math.sin(t/120))+')')}
+$('ctl').onclick=()=>{run=!run;$('ctl').textContent=run?'Pause':'Resume';$('ctl').setAttribute('aria-pressed',String(!run))};
+requestAnimationFrame(frame);
+</script></body></html>

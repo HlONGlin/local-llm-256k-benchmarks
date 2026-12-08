@@ -1,0 +1,9 @@
+[18:58:48] cuda device 0: NVIDIA GeForce RTX 4070, sm_89
+[18:58:48] note: not calibrated on this machine, the defaults are used. Run `rustingstrata calibrate --model <project>\02_部署\models\UD-IQ4_XS\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` once to tune them.
+[18:58:49] expert profile: <user-home>\AppData\Local\rusting_strata\profile-qwen4exp-40x256-912.f32
+[18:58:52] GPU memory: 3107 MB for weights and state (KV 85 MB for 8192 tokens, prefill 629 MB), 4243 of 10496 experts on the GPU in 6940 MB
+[18:58:53] settings: ctx 8192, kv q8, chunk 2048 (flag), mtp 3 (flag), short 32 (default), threads 12 (flag), cache-ram 0 MB
+pp   4086: prefill 1205.1 (643.9-1496.3) tok/s | tg 512: decode 114.1 (107.4-121.6) tok/s
+[18:59:18] expert traffic: 536.5 MB/token -> 63.8 GB/s at 113.4 tok/s
+[18:59:18] MTP drafts accepted 1042/1218 (85.6%)
+[18:59:18] expert hit rate 87.8% (69151 misses), cache swaps 9266
