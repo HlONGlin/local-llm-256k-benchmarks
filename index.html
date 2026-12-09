@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="观看 Pi、OpenCode 和 Claude Code 使用本地 Qwen4-35B-A3B 生成的鹈鹕骑自行车动画。">
-  <title>鹈鹕骑自行车 · 三款 Agent 动画</title>
+  <meta name="description" content="本地 Qwen4-35B-A3B 日用 256K 档的启动命令、API 配置和 Agent 动画。">
+  <title>Qwen4 本地 256K · 日用启动与 API</title>
   <style>
     :root {
       color-scheme: light;
@@ -17,6 +17,43 @@
     main { max-width: 1120px; margin-inline: auto; padding: clamp(20px, 5vw, 64px); }
     h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.2; }
     header p { margin: 14px 0 28px; color: #42546a; }
+    h2 { margin: 0 0 10px; font-size: 1.4rem; }
+    .setup {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+      gap: 18px;
+    }
+    .setup section {
+      min-width: 0;
+      padding: 20px;
+      border: 1px solid #cdd7e4;
+      border-radius: 14px;
+      background: #fff;
+    }
+    .setup p { margin: 10px 0 0; color: #42546a; }
+    .setup pre {
+      margin: 12px 0;
+      padding: 12px;
+      border-radius: 8px;
+      background: #edf1f7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    code { font-family: Consolas, monospace; }
+    .copy {
+      padding: 6px 12px;
+      border: 1px solid #1c57a6;
+      border-radius: 7px;
+      background: #fff;
+      color: #1c57a6;
+      font: inherit;
+      cursor: pointer;
+    }
+    .copy:hover { background: #edf1f7; }
+    .copy:focus-visible { outline: 2px solid #1c57a6; outline-offset: 3px; }
+    .copy-status { margin-left: 8px; color: #42546a; }
+    .demos { margin-top: 36px; }
+    .demos > p { margin: 0 0 16px; color: #42546a; }
     .animations {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
@@ -59,10 +96,33 @@
 <body>
   <main>
     <header>
-      <h1>鹈鹕骑自行车</h1>
-      <p>三款 Agent 使用本地 Qwen4-35B-A3B 生成的动画。打开后自动播放，可暂停或切换骑行方向。</p>
+      <h1>Qwen4 日用 256K</h1>
+      <p>Qwen4-35B-A3B UD-IQ4_XS · RustingStrata v1.7.0 CUDA · 262,144 token · Q8 KV · MTP 3</p>
     </header>
-    <ul class="animations" aria-label="三款 Agent 的动画">
+    <div class="setup">
+      <section aria-labelledby="start-heading">
+        <h2 id="start-heading">启动本地服务</h2>
+        <p>在已放好模型和引擎的目录根路径运行。看到 <code>[slot-cache]</code> 的 <code>ready</code> 后即可调用。</p>
+        <pre><code id="start-command">powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\02_部署\启动Qwen4.ps1" -Profile Daily</code></pre>
+        <button class="copy" type="button" data-copy="start-command" hidden>复制启动命令</button><span class="copy-status" role="status"></span>
+        <p>预填充分块 4096、显存预留 3584 MiB、12 线程、单路。磁盘缓存自动保存和恢复。</p>
+        <p><a class="action" href="https://github.com/HlONGlin/local-llm-256k-benchmarks#复现环境">模型与引擎准备</a></p>
+      </section>
+      <section aria-labelledby="api-heading">
+        <h2 id="api-heading">接入客户端</h2>
+        <p>选择 OpenAI 兼容的 Chat Completions，填入以下参数。</p>
+        <pre><code id="api-settings">Base URL: http://127.0.0.1:8080/v1
+Model: qwen4-local
+Context window: 262144</code></pre>
+        <button class="copy" type="button" data-copy="api-settings" hidden>复制 API 配置</button><span class="copy-status" role="status"></span>
+        <p>完整请求地址为 <code>http://127.0.0.1:8080/v1/chat/completions</code>。</p>
+        <p><a class="action" href="http://127.0.0.1:8080/v1/models">查看本机模型列表</a></p>
+      </section>
+    </div>
+    <section class="demos" aria-labelledby="demos-heading">
+      <h2 id="demos-heading">鹈鹕骑自行车</h2>
+      <p>三款 Agent 的动画。点击试玩，可暂停或切换骑行方向。</p>
+      <ul class="animations" aria-label="三款 Agent 的动画">
       <li>
         <a class="animation" href="03_验证/版本验证/pelican/agent-comparison/direction-variant/pi/pelican.html">
           <img src="03_验证/版本验证/pelican/agent-comparison/direction-variant/pi/initial.png" alt="">
@@ -81,7 +141,28 @@
           <span class="label"><strong>Claude Code</strong><span class="action">观看动画</span></span>
         </a>
       </li>
-    </ul>
+      </ul>
+    </section>
   </main>
+  <script>
+    for (const button of document.querySelectorAll('[data-copy]')) {
+      button.hidden = false;
+      button.addEventListener('click', async () => {
+        const code = document.getElementById(button.dataset.copy);
+        const status = button.nextElementSibling;
+        try {
+          await navigator.clipboard.writeText(code.textContent);
+          status.textContent = '已复制';
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(code);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          status.textContent = '已选中，请按 Ctrl+C';
+        }
+      });
+    }
+  </script>
 </body>
 </html>

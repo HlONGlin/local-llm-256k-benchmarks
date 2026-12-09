@@ -2,9 +2,17 @@
 
 默认档 `Daily` 使用 RustingStrata v1.7.0 CUDA、Qwen4-35B-A3B UD-IQ4_XS、Q8 KV、MTP 深度 3 和单路 262,144 token 上下文。调优数据来自 RTX 4070 12 GB、Core Ultra 7 265KF、32 GB DDR5 主机。 [RustingStrata v1.7.0](https://github.com/RustingStudio/RustingStrata/releases/tag/v1.7.0)
 
-[完整中文发布报告](01_产出/发布报告.md) · [原始测速和复现脚本](03_验证/) · [三款 Agent 对照](03_验证/版本验证/pelican/agent-comparison/)
+## 日用 256K 快速启动
 
-[在线看三份动画](https://hlonglin.github.io/local-llm-256k-benchmarks/) · [本地演示首页](index.html)（下载或克隆仓库后双击打开）
+放好模型和引擎后，在部署目录的上一级运行以下命令。看到启动终端打印的 [slot-cache] ready 事件后即可调用。
+
+~~~powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\02_部署\启动Qwen4.ps1" -Profile Daily
+~~~
+
+客户端选择 OpenAI 兼容的 Chat Completions。Base URL 为 http://127.0.0.1:8080/v1，模型 ID 为 qwen4-local，上下文为 262,144 token。
+
+[在线首页](https://hlonglin.github.io/local-llm-256k-benchmarks/) · [本地首页](index.html) · [完整中文发布报告](01_产出/发布报告.md) · [原始测速和复现脚本](03_验证/) · [三款 Agent 对照](03_验证/版本验证/pelican/agent-comparison/)
 
 ## 复现环境
 
